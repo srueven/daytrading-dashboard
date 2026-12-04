@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-04T05:53:59+01:00",
-  "generated_at_label": "04.12.2026, 05:53 MEZ",
+  "generated_at": "2026-12-04T16:31:40+01:00",
+  "generated_at_label": "04.12.2026, 16:31 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "Moderation in global crude prices, finalizing India-US trade deal: positive for CAD",
+      "title": "US to allow China critical minerals and magnets despite Trump ban. Pentagon tells contractors it will offer waivers on Jan. 1 ban.",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9879474/Moderation-in-global-crude-prices-finalizing-India-US-trade-deal-positive-for-CAD.aspx?xy=rss",
-      "published_zurich": "04.12.2026, 05:46 MEZ",
-      "topic": "Zölle"
+      "url": "https://www.financialjuice.com/News/9880351/US-to-allow-China-critical-minerals-and-magnets-despite-Trump-ban-Pentagon-tells-contractors-it-will-offer-waivers-on-Jan-1-ban.aspx?xy=rss",
+      "published_zurich": "04.12.2026, 16:13 MEZ",
+      "topic": "China"
     },
     {
-      "title": "RBI chief: geopolitical tensions, volatile oil prices present downside risks to near-term growth outlook",
+      "title": "White House Economic Adviser Hassett on Nvidia: Congressional work will help board make the right decision.",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9879437/RBI-chief-geopolitical-tensions-volatile-oil-prices-present-downside-risks-to-near-term-growth-outlook.aspx?xy=rss",
-      "published_zurich": "04.12.2026, 05:40 MEZ",
-      "topic": "Öl"
+      "url": "https://www.financialjuice.com/News/9880347/White-House-Economic-Adviser-Hassett-on-Nvidia-Congressional-work-will-help-board-make-the-right-decision.aspx?xy=rss",
+      "published_zurich": "04.12.2026, 16:12 MEZ",
+      "topic": "Weißes Haus"
     },
     {
-      "title": "The British government sanctions “Rassvet,” the Starlink system used by Russia to enhance its attack drones in Ukraine",
-      "source": "Zona Militar",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdDRWbkEyOWFFeWhDWXJiQ3FRUl9pWXd3QlRUT1VaaXRRREMzNE44S2IybXVPU2czQlJ6eC1TMTl5ME5zUjd1LUJQb2RwTXRlXzN5aGtXWGJ5ai0xTFh3eWVIYW11OWM0NG1LWnNNcU5jakFnMVEtS2g5cTlZeVh6eGh4TzRzRG1vLXBUOVRyVElVYktxOW96bWhuVkl6eXNWekRLa0pfb0FWRF9UYTV4ZlA0RThmRzZlZGxlYjV6X3pEbHBGYm9pb0MtbVBHX2EtVFctZTY3RGJpVGtBWUdjY3lkV3VYcFJ5RlhEM1h3WmY?oc=5",
-      "published_zurich": "04.12.2026, 00:05 MEZ",
+      "title": "Trump: I don't believe Putin will be at G20.",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9880180/Trump-I-dont-believe-Putin-will-be-at-G20.aspx?xy=rss",
+      "published_zurich": "04.12.2026, 14:33 MEZ",
       "topic": "Ukraine"
     },
     {
-      "title": "Kaine pushes to cut Iran war funding as another government shutdown deadline approaches",
-      "source": "WVIR",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFFmbVRjQ2lMbzFJS0dPWHk5bHFVcjhvZ3NqeXhleTJ5UDdsZGhqZTViLTRmQ2hqZm9hU2ZGalNQa0liaWI0RzE1T0J0N2duNlNxeno0cmZQd01OSFdrTUFkbTFCSkExa0JJMG55OGdiVUNBSWoyWVNNTXEySDU4di1yTG90YTRnU1A0c1FkQ3hJSV9rcVhsN0lKVHE1SkhhQTRrU3pyUGZKY2hYVzNFSngyWkpieTjSAcsBQVVfeXFMTmxKbHFJVlUwNTZxSDlfU0JMMXBYajRxSTBvLTBDRlVYWThidXhORlFWeDNSellLV3VvMUU3WFo3TmppX3E5MmdfMklaTU9XNmFVOWJCMVNLbUJfcnV5Y3lQRE5GNzhRUzVFR1VRRUVyYXlzcThrcE1TNW43VmgzcVByT3dyaUx1TDhaNV9oQUtiSDdYXzNvekNzdG0tQ3dsQ2ZPUUxmTmZNY1pqb0FxdmJmTFp5X2xBcnNURGhMYVUwek5tNTI5YXBCMXc?oc=5",
-      "published_zurich": "03.12.2026, 23:22 MEZ",
-      "topic": "Iran"
+      "title": "Nakamoto expands Bitcoin downside hedges to mitigate price decline impact.",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9880111/Nakamoto-expands-Bitcoin-downside-hedges-to-mitigate-price-decline-impact.aspx?xy=rss",
+      "published_zurich": "04.12.2026, 14:10 MEZ",
+      "topic": "Krypto"
     },
     {
-      "title": "Trump, Democratic leader Jeffries speak as government shutdown looms | Hindustan Times",
-      "source": "Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVTZKdG9IV0FVeGNsS2g0T2x0SDZvU3JGYk9YNkVjZTRLbmN5bEU5NUFvajZBRnZrX3ZRTGJ3ZjYxZUJJLVB2aE5DMzJEM01TcUV0V3NySDJydm5iSV9BZWFPYS02aGMtUlRTLS1rcXpTM3MtdGFGSmxJTUVJZmM3YzdmbVRoUng1VDNQWnBsYzFRMndlQVY4ZTFoZndEQ2xYV0p5VE1zRVQ2cks1X2F2YXdhWkxyMEJ2TlpOOHE4Q1lYeTJvRXNSajFsUWRjazdvOWpTQmUtcEQwSnllRHdiLURCeWZkX3fSAewBQVVfeXFMT25Oci15RHlSSGFXMldsN0hQS0p1NHEyQVlEVHN4WG5Mc0xRYzN1M19XY0hjell2dURjeVo1XzBjX1VfZ2E2WmZ3dDNpeHliejJxbGNKanowVlgwQ1VmSmNfczh3bFVYSVVrd1lqaDJyV0wwRDV0LXpyZ3Y4ODN2enp4alZMTVVBVEtKZ2JxMnhrUnpnWGZsemNqSzdtVTNFODZsZGIzTFpHNC1rSG5iM01MckFtU0RMMmhJWVBzWllndndNa1hOSEtaN21HUElYY1luLWw2TzVWMk9SNnN2LVJNdldqbTY0UXlDY2k?oc=5",
-      "published_zurich": "03.12.2026, 22:04 MEZ",
+      "title": "Clock ticking, US senators see path to deal to avoid government shutdown",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5",
+      "published_zurich": "04.12.2026, 09:06 MEZ",
       "topic": "Shutdown"
     }
   ]
