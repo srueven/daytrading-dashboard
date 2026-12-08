@@ -1,16 +1,54 @@
 {
-  "generated_at": "2026-12-07T15:27:21+01:00",
-  "generated_at_label": "07.12.2026, 15:27 MEZ",
+  "generated_at": "2026-12-08T16:00:39+01:00",
+  "generated_at_label": "08.12.2026, 16:00 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Forex Factory · ff_calendar_thisweek.json",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
-      "date": "2026-12-07",
-      "time": "14:30",
-      "time_zurich": "2026-12-07T14:30:00+01:00",
-      "title": "ECB President-Designate Hernandez de Cos Speaks",
-      "country": "EUR",
+      "date": "2026-12-08",
+      "time": "15:30",
+      "time_zurich": "2026-12-08T15:30:00+01:00",
+      "title": "Treasury Sec Bessent Speaks",
+      "country": "USD",
+      "impact": "Medium",
+      "impact_de": "mittel"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "time_zurich": "2026-12-09T20:00:00+01:00",
+      "title": "Federal Funds Rate",
+      "country": "USD",
+      "impact": "High",
+      "impact_de": "hoch",
+      "forecast": "4.25%",
+      "previous": "4.00%"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "time_zurich": "2026-12-09T20:00:00+01:00",
+      "title": "FOMC Economic Projections",
+      "country": "USD",
+      "impact": "High",
+      "impact_de": "hoch"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "time_zurich": "2026-12-09T20:00:00+01:00",
+      "title": "FOMC Statement",
+      "country": "USD",
+      "impact": "High",
+      "impact_de": "hoch"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:30",
+      "time_zurich": "2026-12-09T20:30:00+01:00",
+      "title": "FOMC Press Conference",
+      "country": "USD",
       "impact": "High",
       "impact_de": "hoch"
     }
