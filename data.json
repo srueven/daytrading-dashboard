@@ -119,6 +119,21 @@
       "show_premarket": false,
       "weight_pct": null,
       "gv_pct": null
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum",
+      "alias": "ETH",
+      "price": 1509.27,
+      "change_pct": 5.399,
+      "change_5d_pct": 6.741,
+      "change_30d_pct": -29.214,
+      "market_state": "REGULAR",
+      "market_open": true,
+      "premarket_pct": null,
+      "show_premarket": false,
+      "weight_pct": null,
+      "gv_pct": null
     }
   ],
   "asia_wrap": "Risk-on nach Nasdaq-Rekordschluss Mo: AI/Semis (AMD >$1T) tragen NQ; Asien/Overnight halten NQ knapp grün, ES flat. Gold leicht weicher, Öl weiter unter Druck (−2.7% vs Mo). 10y wieder unter 5% stützt Duration/Tech.",
@@ -126,7 +141,7 @@
   "takeaway": "Equities fest (NQ ATH-Nähe), Crypto stark (XRP/BTC +5–6%), Öl weiter abverkauft, Gold ruhig. Bias long MNQ solange Futures halten — Fed-Speak + ADP als Intraday-Risiko; Do Trump–Xi Event-Risk.",
   "sources": [
     "Yahoo Finance CME Futures (NQ=F, ES=F, GC=F, CL=F)",
-    "Yahoo Finance Crypto (XRP-USD, BTC-USD)",
+    "Yahoo Finance Crypto (XRP-USD, BTC-USD, ETH-USD)",
     "FinancialJuice RSS (feed.ashx?xy=rss)",
     "US economic calendar 22.09.2026 (ADP, Richmond Fed, Fed speakers, 2y auction, API)",
     "Reuters / market wires: Trump–Xi, Iran/UNGA, US–China AI talks"
