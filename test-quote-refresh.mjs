@@ -150,8 +150,15 @@ test("holdings stay separate percentages and match the saved snapshot", () => {
   const stockWeight = stocks.reduce((sum, s) => sum + (s.weight_pct || 0), 0);
   assert.ok(Math.abs(stockWeight - 100) < 0.05);
   assert.equal(crypto.find(s => s.symbol === "BTC-USD").weight_pct, null);
+  assert.equal(crypto.find(s => s.symbol === "BTC-USD").gv_pct, null);
+  assert.equal(crypto.find(s => s.symbol === "ETH-USD").weight_pct, null);
+  assert.equal(crypto.find(s => s.symbol === "ETH-USD").gv_pct, null);
   assert.equal(crypto.find(s => s.symbol === "XRP-USD").weight_pct, 100);
+  assert.equal(Object.hasOwn(data.crypto_holdings_norm, "ETH-USD"), false);
+  assert.equal(Object.hasOwn(data.crypto_holdings_norm, "BTC-USD"), false);
+  assert.deepEqual(Object.keys(data.crypto_holdings_norm), ["XRP-USD"]);
   assert.equal(JSON.stringify(stocks).includes("purchase"), false);
+  assert.equal(JSON.stringify(data.crypto).includes("purchase"), false);
 });
 
 test("published XRP basis is the normalized ratio and the snapshot gain", () => {
@@ -169,6 +176,20 @@ test("published XRP basis is the normalized ratio and the snapshot gain", () => 
   assert.equal(data.updated_at, "2026-11-07T01:05:58+01:00");
   assert.equal(data.updated_at_label, "07.11.2026, 01:05 MEZ");
   assert.equal(data.crypto.find(c => c.symbol === "BTC-USD").gv_pct, null);
+  const eth = data.crypto.find(c => c.symbol === "ETH-USD");
+  assert.equal(eth.name, "Ethereum");
+  assert.equal(eth.alias, "ETH");
+  assert.equal(eth.price, 1509.27);
+  assert.equal(eth.change_pct, 5.399);
+  assert.equal(eth.change_5d_pct, 6.741);
+  assert.equal(eth.change_30d_pct, -29.214);
+  assert.equal(eth.weight_pct, null);
+  assert.equal(eth.gv_pct, null);
+  assert.match(page, /"ETH-USD": "CRYPTO:ETHUSD"/);
+  assert.match(page, /id="tv-eth"/);
+  assert.match(page, /symbol=CRYPTO%3AETHUSD/);
+  assert.match(code, /"ETH-USD": "ETH-USD"/);
+  assert.equal(page.includes("purchase price"), false);
 });
 
 test("headline selection caps trump soundbites and keeps https links", () => {
@@ -206,7 +227,10 @@ function sampleData() {
       { symbol: "ONDS", name: "Ondas", alias: "ONDS", price: 1, change_pct: 0, change_5d_pct: 0, change_30d_pct: 0, weight_pct: 50, gv_pct: 1 },
       { symbol: "HIMS", name: "Hims", alias: "HIMS", price: 1, change_pct: 0, change_5d_pct: 0, change_30d_pct: 0, weight_pct: 50, gv_pct: -1 },
     ],
-    crypto: [{ symbol: "BTC-USD", name: "Bitcoin", alias: "BTC", price: 1, change_pct: 0, change_5d_pct: 0, change_30d_pct: 0, weight_pct: null, gv_pct: null }],
+    crypto: [
+      { symbol: "BTC-USD", name: "Bitcoin", alias: "BTC", price: 1, change_pct: 0, change_5d_pct: 0, change_30d_pct: 0, weight_pct: null, gv_pct: null },
+      { symbol: "ETH-USD", name: "Ethereum", alias: "ETH", price: 1, change_pct: 0, change_5d_pct: 0, change_30d_pct: 0, weight_pct: null, gv_pct: null },
+    ],
     holdings_norm: { ONDS: { u: 2, c: 10 }, HIMS: { u: 1, c: 20 } },
     crypto_holdings_norm: { "BTC-USD": { u: 1, c: 100 } },
     financialjuice: [{ time: "01:00", title: "old", link: "https://www.financialjuice.com/old", source: "FinancialJuice" }],
@@ -246,7 +270,9 @@ function installFetch(handler) {
 
 test("successful refresh updates prices, weights and the fetch time", async () => {
   const now = new Date("2026-11-07T15:37:00Z");
+  const urls = [];
   const fetchImpl = installFetch(async (url) => {
+    urls.push(url);
     if (url.includes("quote.htm")) return jsonResponse(quotes());
     if (url.includes("restQuote")) {
       return jsonResponse({ FormattedQuoteResult: { FormattedQuote: [{ symbol: "@ND.1", code: 0, settlePrice: "108", settleDate: "2026-11-06" }] } });
@@ -282,6 +308,17 @@ test("successful refresh updates prices, weights and the fetch time", async () =
   assert.equal(result.data.crypto[0].price, 200);
   assert.equal(result.data.crypto[0].change_pct, QR.pctChange(200, 180));
   assert.equal(result.data.crypto[0].market_open, true);
+  const eth = result.data.crypto.find(c => c.symbol === "ETH-USD");
+  assert.equal(eth.price, 200);
+  assert.equal(eth.change_pct, QR.pctChange(200, 180));
+  assert.equal(eth.market_open, true);
+  assert.equal(eth.weight_pct, null);
+  assert.equal(eth.gv_pct, null);
+  assert.equal(Object.hasOwn(result.data.crypto_holdings_norm, "ETH-USD"), false);
+  assert.ok(urls.some(u => u.includes("/products/ETH-USD/ticker")));
+  assert.ok(urls.some(u => u.includes("/products/ETH-USD/stats")));
+  assert.ok(urls.some(u => u.includes("/products/ETH-USD/candles?granularity=86400")));
+  assert.ok(urls.some(u => u.includes("/products/BTC-USD/ticker")));
   assert.equal(result.weightsFresh.stocks, true);
   assert.equal(result.weightsFresh.crypto, true);
   const weights = result.data.stocks.map(s => s.weight_pct);
@@ -293,7 +330,7 @@ test("successful refresh updates prices, weights and the fetch time", async () =
   assert.match(result.sourceLabel, /Krypto-Quelle/);
   assert.equal(result.data.financialjuice[0].title, "Oil and OPEC supply");
   assert.equal(result.data.financialjuice_note.includes("beim Öffnen"), true);
-  assert.equal(JSON.stringify(result.data.sources).includes("Coinbase"), true);
+  assert.match(JSON.stringify(result.data.sources), /Coinbase Exchange \(BTC, XRP, ETH\)/);
   assert.equal(JSON.stringify(result.data).includes("purchase price"), false);
 });
 
@@ -309,8 +346,10 @@ test("total timeout keeps the previous timestamp and prices", async () => {
   assert.equal(result.data.futures[0].price, 1);
   assert.equal(result.data.stocks[0].price, 1);
   assert.equal(result.data.crypto[0].price, 1);
+  assert.equal(result.data.crypto.find(c => c.symbol === "ETH-USD").price, 1);
   assert.equal(result.data.financialjuice[0].title, "old");
-  assert.equal(result.view.staleSymbols.length, 4);
+  assert.equal(result.view.staleSymbols.length, 5);
+  assert.ok(result.view.staleSymbols.includes("ETH-USD"));
 });
 
 test("partial failure keeps the failed price and does not recompute stock weights", async () => {
@@ -328,6 +367,11 @@ test("partial failure keeps the failed price and does not recompute stock weight
     }
     if (url.includes("symbol=HIMS")) return jsonResponse("nope", 503);
     if (url.includes("charts/1M.json")) return jsonResponse(bars(10));
+    if (url.includes("ETH-USD") && url.includes("/ticker")) return jsonResponse({ price: "200", time: "2026-11-07T15:36:30Z" });
+    if (url.includes("ETH-USD") && url.includes("/stats")) return jsonResponse({ open: "180" });
+    if (url.includes("ETH-USD") && url.includes("/candles")) {
+      return jsonResponse([[Date.parse("2026-11-06T00:00:00Z") / 1000, 1, 1, 1, 180, 1]]);
+    }
     if (url.includes("BTC-USD")) return jsonResponse("down", 500);
     if (url.includes("financialjuice")) return jsonResponse("blocked", 429);
     throw new Error("unexpected " + url);
@@ -343,9 +387,15 @@ test("partial failure keeps the failed price and does not recompute stock weight
   assert.equal(result.data.stocks[0].weight_pct, 50);
   assert.equal(result.weightsFresh.stocks, false);
   assert.equal(result.data.crypto[0].price, 1);
+  const eth = result.data.crypto.find(c => c.symbol === "ETH-USD");
+  assert.equal(eth.price, 200);
+  assert.equal(eth.weight_pct, null);
+  assert.equal(eth.gv_pct, null);
+  assert.equal(result.weightsFresh.crypto, false);
   assert.equal(result.data.financialjuice[0].title, "old");
   assert.ok(result.view.staleSymbols.includes("HIMS"));
   assert.ok(result.view.staleSymbols.includes("BTC-USD"));
+  assert.equal(result.view.staleSymbols.includes("ETH-USD"), false);
   assert.equal(result.fjOk, false);
   assert.equal(result.data.updated_at_label, "07.11.2026, 16:37 MEZ");
 });
@@ -377,5 +427,7 @@ test("retry after a failed attempt can replace the stale snapshot", async () => 
   assert.equal(again.ok, true);
   assert.equal(again.data.stocks[0].price, 10);
   assert.equal(again.data.crypto[0].price, 200);
+  assert.equal(again.data.crypto.find(c => c.symbol === "ETH-USD").price, 200);
+  assert.equal(again.data.crypto.find(c => c.symbol === "ETH-USD").weight_pct, null);
   assert.notEqual(again.data.updated_at, data.updated_at);
 });

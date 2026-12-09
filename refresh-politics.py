@@ -53,10 +53,10 @@ TOPIC_RULES: list[tuple[str, tuple[str, ...]]] = [
     ("Ukraine", ("ukraine", "zelensky", "putin", "russia")),
     ("Shutdown", ("government shutdown", "shutdown")),
     ("Treasury", ("bessent", "treasury")),
-    ("Krypto", ("bitcoin", "btc", "xrp", "crypto")),
+    ("Krypto", ("bitcoin", "btc", "xrp", "ethereum", "eth", "crypto")),
     ("Weißes Haus", ("white house", "trump")),
 ]
-MARKET_WORDS = ("nasdaq", "s&p", "futures", "stocks", "gold", "oil", "bitcoin", "xrp", "yields", "dollar")
+MARKET_WORDS = ("nasdaq", "s&p", "futures", "stocks", "gold", "oil", "bitcoin", "xrp", "ethereum", "eth", "yields", "dollar")
 
 
 def zurich_label(dt: datetime) -> str:

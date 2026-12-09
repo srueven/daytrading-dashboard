@@ -49,7 +49,7 @@ def _kw_match(low: str, kw: str) -> bool:
     return re.search(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])", low) is not None
 
 
-# Keyword weights for daytrading focus (MNQ/NQ, ES, Gold, Oil, XRP/BTC).
+# Keyword weights for daytrading focus (MNQ/NQ, ES, Gold, Oil, XRP/BTC/ETH).
 # Longer / more specific phrases first within each group when matching.
 FJ_KEYWORDS: list[tuple[str, int]] = [
     # Fed / US rates / labor / inflation
@@ -106,7 +106,8 @@ FJ_KEYWORDS: list[tuple[str, int]] = [
     ("xrp", 10),
     ("ripple", 9),
     ("crypto", 8),
-    ("ethereum", 6),
+    ("ethereum", 10),
+    ("eth", 10),
     # Macro / geopolitics that move markets
     ("ecb", 9),
     ("lagarde", 8),
@@ -145,7 +146,7 @@ FJ_TOPIC_RULES: list[tuple[str, tuple[str, ...]]] = [
                          "adp", "unemployment", "jobless")),
     ("oil", ("oil", "opec", "crude", "brent", "wti", "gasoline", "petroleum")),
     ("gold", ("gold", "xau", "bullion")),
-    ("crypto", ("bitcoin", "btc", "xrp", "ripple", "crypto", "ethereum")),
+    ("crypto", ("bitcoin", "btc", "xrp", "ripple", "crypto", "ethereum", "eth")),
     ("equities", ("nasdaq", "s&p", "s&amp;p", "dow", "mnq", "mes", "stock market",
                   "equity", "futures")),
     ("china_trade", ("china", "xi ", "beijing", "tariff", "section 301", "ustr",

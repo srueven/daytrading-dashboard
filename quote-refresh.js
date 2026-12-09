@@ -1,7 +1,7 @@
 /* On-open quotes for the static dashboard.
  * No polling, no API keys, no CORS proxy, no bot or model calls.
  * Stocks and futures: CNBC public quote + daily chart (browser CORS *).
- * BTC and XRP: Coinbase Exchange public market data (browser CORS *).
+ * BTC, XRP and ETH: Coinbase Exchange public market data (browser CORS *).
  * Headlines: FinancialJuice RSS when the browser can read it.
  * Last embedded snapshot stays on screen if a request fails.
  */
@@ -31,6 +31,7 @@
   var COINBASE_PRODUCT = {
     "BTC-USD": "BTC-USD",
     "XRP-USD": "XRP-USD",
+    "ETH-USD": "ETH-USD",
   };
 
   var DOW = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
@@ -630,7 +631,7 @@
     ["futures", 5], ["equity", 5], ["stock market", 7], ["opec", 11], ["crude", 10],
     ["brent", 9], ["wti", 9], ["oil", 9], ["gasoline", 6], ["gold", 10], ["xau", 8],
     ["silver", 6], ["commodity", 5], ["bitcoin", 10], ["btc", 10], ["xrp", 10],
-    ["ripple", 9], ["crypto", 8], ["ethereum", 6], ["ecb", 9], ["lagarde", 8], ["boj", 7],
+    ["ripple", 9], ["crypto", 8], ["ethereum", 10], ["eth", 10], ["ecb", 9], ["lagarde", 8], ["boj", 7],
     ["tariff", 10], ["section 301", 9], ["ustr", 8], ["china", 8], ["xi ", 8],
     ["beijing", 7], ["iran", 10], ["israel", 7], ["ukraine", 7], ["russia", 7],
     ["war", 8], ["sanctions", 8], ["geopolit", 8], ["venezuela", 7], ["greenland", 6],
@@ -643,7 +644,7 @@
     ["inflation_labor", ["cpi", "pce", "inflation", "nfp", "nonfarm", "payroll", "adp", "unemployment", "jobless"]],
     ["oil", ["oil", "opec", "crude", "brent", "wti", "gasoline", "petroleum"]],
     ["gold", ["gold", "xau", "bullion"]],
-    ["crypto", ["bitcoin", "btc", "xrp", "ripple", "crypto", "ethereum"]],
+    ["crypto", ["bitcoin", "btc", "xrp", "ripple", "crypto", "ethereum", "eth"]],
     ["equities", ["nasdaq", "s&p", "s&amp;p", "dow", "mnq", "mes", "stock market", "equity", "futures"]],
     ["china_trade", ["china", "xi ", "beijing", "tariff", "section 301", "ustr", "trade war"]],
     ["iran_geo", ["iran", "israel", "middle east"]],
@@ -989,7 +990,7 @@
       fetchedAtLabel = next.updated_at_label;
       next.source_as_of_label = sourceSummary(sourceRows);
       var sources = (next.sources || []).filter(function (s) { return String(s).indexOf("Live:") !== 0; });
-      sources.push("Live: CNBC Quote Cache (Aktien & Futures) und Coinbase Exchange (BTC, XRP), Abruf beim Öffnen");
+      sources.push("Live: CNBC Quote Cache (Aktien & Futures) und Coinbase Exchange (BTC, XRP, ETH), Abruf beim Öffnen");
       if (fjOk) sources.push("Live: FinancialJuice RSS, Abruf beim Öffnen");
       next.sources = sources;
     }
