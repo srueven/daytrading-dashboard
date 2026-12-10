@@ -1,48 +1,10 @@
 {
-  "generated_at": "2026-12-09T18:30:10+01:00",
-  "generated_at_label": "09.12.2026, 18:30 MEZ",
+  "generated_at": "2026-12-10T20:03:02+01:00",
+  "generated_at_label": "10.12.2026, 20:03 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Forex Factory · ff_calendar_thisweek.json",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
-    {
-      "date": "2026-12-09",
-      "time": "20:00",
-      "time_zurich": "2026-12-09T20:00:00+01:00",
-      "title": "Federal Funds Rate",
-      "country": "USD",
-      "impact": "High",
-      "impact_de": "hoch",
-      "forecast": "4.25%",
-      "previous": "4.00%"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "20:00",
-      "time_zurich": "2026-12-09T20:00:00+01:00",
-      "title": "FOMC Economic Projections",
-      "country": "USD",
-      "impact": "High",
-      "impact_de": "hoch"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "20:00",
-      "time_zurich": "2026-12-09T20:00:00+01:00",
-      "title": "FOMC Statement",
-      "country": "USD",
-      "impact": "High",
-      "impact_de": "hoch"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "20:30",
-      "time_zurich": "2026-12-09T20:30:00+01:00",
-      "title": "FOMC Press Conference",
-      "country": "USD",
-      "impact": "High",
-      "impact_de": "hoch"
-    },
     {
       "date": "2026-12-10",
       "time": "14:30",
@@ -86,6 +48,26 @@
       "impact_de": "hoch",
       "forecast": "3.7%",
       "previous": "3.7%"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "08:00",
+      "time_zurich": "2026-12-11T08:00:00+01:00",
+      "title": "GDP m/m",
+      "country": "GBP",
+      "impact": "High",
+      "impact_de": "hoch",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "20:00",
+      "time_zurich": "2026-12-11T20:00:00+01:00",
+      "title": "FOMC Member Waller Speaks",
+      "country": "USD",
+      "impact": "Medium",
+      "impact_de": "mittel"
     }
   ]
 }

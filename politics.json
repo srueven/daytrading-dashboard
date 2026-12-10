@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-09T18:30:10+01:00",
-  "generated_at_label": "09.12.2026, 18:30 MEZ",
+  "generated_at": "2026-12-10T20:03:02+01:00",
+  "generated_at_label": "10.12.2026, 20:03 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "U.S. Government Shutdown — Is Ukraine at Risk of Losing Critically Important Military Support",
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLXo1d2owdjltOE9rbjBzVTVNWklNNDYxdWU0YWFMamdWYTJMUkRuaUNIeDVxcVZtQ05ac2ZDYVpqc0JSNDhoUHRfejlzc2paM1hPdUNwRFRQUnB1UFZ2SUxwbGhtX0JsSjRnTTd3LWk4OEFzaDJCVGJUV2lwdmx0cm41bXpSVngtUDA4Y2pYYldIeWlaYkFsWGd3Z25QVGtTQ0JNTFRlY0RxMjFh0gGrAUFVX3lxTE5TMzVMdHloQlJNRGYzeVUzcThkaXJ6dUlvNERYQjN6SEwwb2hfa0FmVXVhclZTVkRVMWxKckptUUJ2YmhPOFBzdlM0emJoZEtMN2ItWTF6YkVEaWxZZGQ1enNXVE95VDhuSDFpNTU0TXRWUU9QU0t5MWQ1aDNYUHJ0YmNWdE9fdWFIbS1rWUtjZEF1QXFVa0J2b3Q4bW5LNktPcC1rRkRaTE1QSQ?oc=5",
-      "published_zurich": "09.12.2026, 17:01 MEZ",
-      "topic": "Ukraine"
-    },
-    {
-      "title": "Duckworth on government shutdown threat, funding for Iran war",
-      "source": "Capitol City Now",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzhESHdOeEFTVW9waEI2cDZOTXViN3ZlSS0tdElOb3VnSk55NGJJaXJoTHN3M2kybFFFQXFYWlJYQUdJQ0llamwtR2RmYldpNzEyT19WbU5xSXE0VEh5RE96Wk5zaDEwWFE0Y0UxRUxtZWdMUjVsLVFqYjJ1cU9HYlktOTZnNEdoSjdiczFWdFE5b1B5dnFHODhaeGtHTzZtMFE?oc=5",
-      "published_zurich": "09.12.2026, 16:53 MEZ",
-      "topic": "Iran"
-    },
-    {
-      "title": "Trump’s threat to redeploy troops over a government shutdown would face major hurdles, experts say",
-      "source": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmxZdDhlZXNnUDd4cVk2UHpSa053VzRUMENOa3BMb0c1cHdoaW1jT0k4X09wVzl5LTFCbmt3UHZpSGh0MXNhT2NISE9lZUFlaWFnTXlyd1R6a1JTdmNIQkhUc2szdVpLYzBMS21IM1lMVERDb0ZpeTMydzdmX2M4TFpnZG1WSlZTUkhJMzhWVlNpeTU1U2Z6ajNQdm5jcUE1cG1vR3FvTld6RHJvOXBSNkRUcU1mRWZuNmNXS0dJTkFEUVlOUTlwRg?oc=5",
-      "published_zurich": "09.12.2026, 16:21 MEZ",
+      "title": "President Trump weighs in as possible government shutdown looms",
+      "source": "WHIO TV",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazhUbkhobDY0RDFWeU1HYVE1NHBqVVVLUEdiUjR0eVh6a19IZjRKLVhtcm9IZnZQSWhhMk1KU3l4RW5GenhqcTZkZzctbG9WMFNDN1Y2dkl2QnVBN3pBUjZtWkNsLVkyTlVrTnIxVXIxcDhHcDNtYXJmVHU2TFRzY2d3UThFazRfOXZxOHV5S1hWWEd6WDhwUjJabWJYTlQtZ1FTZTJxUFZUMjFNQkY1S3NDZzFjdHZkZjJ5STdB?oc=5",
+      "published_zurich": "10.12.2026, 19:58 MEZ",
       "topic": "Shutdown"
     },
     {
-      "title": "US Sentiment: Bitcoin Claws Back Some Losses, Traders Await FOMC & SEP - FJElite",
+      "title": "Trump on Iran: I'd like to be nice, sometimes nice doesn't work",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9886792/US-Sentiment-Bitcoin-Claws-Back-Some-Losses-Traders-Await-FOMC--SEP---FJElite.aspx?xy=rss",
-      "published_zurich": "09.12.2026, 14:59 MEZ",
-      "topic": "Fed"
+      "url": "https://www.financialjuice.com/News/9888883/Trump-on-Iran-Id-like-to-be-nice-sometimes-nice-doesnt-work.aspx?xy=rss",
+      "published_zurich": "10.12.2026, 16:33 MEZ",
+      "topic": "Iran"
     },
     {
-      "title": "EU chiefs plan to meet China’s Xi at the G20 as trade tensions grow.",
+      "title": "Trump: China will buy a lot more soybeans.",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9886770/EU-chiefs-plan-to-meet-Chinas-Xi-at-the-G20-as-trade-tensions-grow.aspx?xy=rss",
-      "published_zurich": "09.12.2026, 14:45 MEZ",
+      "url": "https://www.financialjuice.com/News/9888759/Trump-China-will-buy-a-lot-more-soybeans.aspx?xy=rss",
+      "published_zurich": "10.12.2026, 15:24 MEZ",
       "topic": "China"
+    },
+    {
+      "title": "Trump Moves To Ban Canada From US Contracts As Trade Deal Drags On",
+      "source": "Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2FHYmx4SmxlcnF6Zk5POHpXVjlLMVcxSzd4cXF0UGlqRzdWYURVaWJCeFJOWXF5emlVQi0wZEpMRFhxT0ttd0dueTlVY3VtbkZRSTBGWldNRTdUVmNyNmg1bVdYbTN6cm1FMW1hbmZ0Ymh4NDcyMmxadXM0VlRQd2o1bE9ncmNK?oc=5",
+      "published_zurich": "10.12.2026, 15:01 MEZ",
+      "topic": "Zölle"
+    },
+    {
+      "title": "Putin jokes Melania Trump could work for Russian government on humanitarian issues",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3dBUnk2b3Rxd2JQODlPQTJVbl9TLVhPVXFFcnZmRlJlOTQ4Tkx0Q2ZacEl5WjA2R0MzbTZvN0ZhZk1JWlh2bmtwSmNHUUczTmU2a2dsTlFhZEJkNFh0TE9OZ2VmN3hPd2F1dURaRHc5QjNqMFhPa2Vud19QY2ZtWHhHYWJiQU9GOE56UnNRQVRWNkFxUVZOMnRzdk1lcTEyNU16NnVEVGlGNlprd0ZYNHd0NkI4VmtUNm9Fdkt0ZG8?oc=5",
+      "published_zurich": "10.12.2026, 12:58 MEZ",
+      "topic": "Ukraine"
     }
   ]
 }
