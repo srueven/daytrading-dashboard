@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-10T20:03:02+01:00",
-  "generated_at_label": "10.12.2026, 20:03 MEZ",
+  "generated_at": "2026-12-11T21:18:11+01:00",
+  "generated_at_label": "11.12.2026, 21:18 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "President Trump weighs in as possible government shutdown looms",
-      "source": "WHIO TV",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazhUbkhobDY0RDFWeU1HYVE1NHBqVVVLUEdiUjR0eVh6a19IZjRKLVhtcm9IZnZQSWhhMk1KU3l4RW5GenhqcTZkZzctbG9WMFNDN1Y2dkl2QnVBN3pBUjZtWkNsLVkyTlVrTnIxVXIxcDhHcDNtYXJmVHU2TFRzY2d3UThFazRfOXZxOHV5S1hWWEd6WDhwUjJabWJYTlQtZ1FTZTJxUFZUMjFNQkY1S3NDZzFjdHZkZjJ5STdB?oc=5",
-      "published_zurich": "10.12.2026, 19:58 MEZ",
-      "topic": "Shutdown"
+      "title": "Brent crude futures settle at $84.77/bbl, down $5.41, 6%.",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9890953/Brent-crude-futures-settle-at-8477bbl-down-541-6.aspx?xy=rss",
+      "published_zurich": "11.12.2026, 20:52 MEZ",
+      "topic": "Öl"
     },
     {
-      "title": "Trump on Iran: I'd like to be nice, sometimes nice doesn't work",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9888883/Trump-on-Iran-Id-like-to-be-nice-sometimes-nice-doesnt-work.aspx?xy=rss",
-      "published_zurich": "10.12.2026, 16:33 MEZ",
+      "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE?oc=5",
+      "published_zurich": "11.12.2026, 20:50 MEZ",
       "topic": "Iran"
     },
     {
-      "title": "Trump: China will buy a lot more soybeans.",
+      "title": "Trump: Putin agreed to a holiday ceasefire Dec 31-Jan 2, and again from January 6th through January 8th - Truth Social.",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9888759/Trump-China-will-buy-a-lot-more-soybeans.aspx?xy=rss",
-      "published_zurich": "10.12.2026, 15:24 MEZ",
-      "topic": "China"
-    },
-    {
-      "title": "Trump Moves To Ban Canada From US Contracts As Trade Deal Drags On",
-      "source": "Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2FHYmx4SmxlcnF6Zk5POHpXVjlLMVcxSzd4cXF0UGlqRzdWYURVaWJCeFJOWXF5emlVQi0wZEpMRFhxT0ttd0dueTlVY3VtbkZRSTBGWldNRTdUVmNyNmg1bVdYbTN6cm1FMW1hbmZ0Ymh4NDcyMmxadXM0VlRQd2o1bE9ncmNK?oc=5",
-      "published_zurich": "10.12.2026, 15:01 MEZ",
-      "topic": "Zölle"
-    },
-    {
-      "title": "Putin jokes Melania Trump could work for Russian government on humanitarian issues",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3dBUnk2b3Rxd2JQODlPQTJVbl9TLVhPVXFFcnZmRlJlOTQ4Tkx0Q2ZacEl5WjA2R0MzbTZvN0ZhZk1JWlh2bmtwSmNHUUczTmU2a2dsTlFhZEJkNFh0TE9OZ2VmN3hPd2F1dURaRHc5QjNqMFhPa2Vud19QY2ZtWHhHYWJiQU9GOE56UnNRQVRWNkFxUVZOMnRzdk1lcTEyNU16NnVEVGlGNlprd0ZYNHd0NkI4VmtUNm9Fdkt0ZG8?oc=5",
-      "published_zurich": "10.12.2026, 12:58 MEZ",
+      "url": "https://www.financialjuice.com/News/9890709/Trump-Putin-agreed-to-a-holiday-ceasefire-Dec-31-Jan-2-and-again-from-January-6th-through-January-8th---Truth-Social.aspx?xy=rss",
+      "published_zurich": "11.12.2026, 18:05 MEZ",
       "topic": "Ukraine"
+    },
+    {
+      "title": "White House: Anthropic's Brown donating stock to Trump Accounts. $ANT",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9890574/White-House-Anthropics-Brown-donating-stock-to-Trump-Accounts-ANT.aspx?xy=rss",
+      "published_zurich": "11.12.2026, 16:24 MEZ",
+      "topic": "Weißes Haus"
+    },
+    {
+      "title": "Russia’s Putin congratulates Eisenkot; China says ready to work with new government",
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcGs0aXVpbXpaMjFxRjNjNVlGU05aY1lleHRDVUFFSy0yVlEtMFNUWUloZlN4b1JiQ1dMODRES3ZrQ0gxN2oySFB2STExVnlIMGtaamNKT01jU3hNUE13bnl2WmRUWTBBSF9LTVNvMFFSWmF5VktvUm5CclJKX3ZfVFcxY0NGZHZyZEZncDl4SFEwX2pBV01jTW5MeUpXc2pOZWZSSVRlZ1JydVBJdW94NkZ30gG3AUFVX3lxTE5NRnQ2OC1YdnV3MXAwdlpTcVVlUDc3VjBiTFRMTmV2WFpfUjlWb3FuSWduR1dQTmU0eTRYSGxyT2NRZG1XUUZnWWdsTUh6S0ZvNnBQekozZzZIVXdVU2wtUHRvNTdraEZ2LW90VExGOFNaTnlxV2xGTGVTVTA0Zk9VWWpvNUVETmtwdkpCd1BBUnJCUlA0OElvRW41TktnUTNvSU1FVkFsYmozNUFXZm1EdFNSRkt0cw?oc=5",
+      "published_zurich": "11.12.2026, 14:21 MEZ",
+      "topic": "China"
     }
   ]
 }

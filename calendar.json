@@ -1,54 +1,10 @@
 {
-  "generated_at": "2026-12-10T20:03:02+01:00",
-  "generated_at_label": "10.12.2026, 20:03 MEZ",
+  "generated_at": "2026-12-11T21:18:11+01:00",
+  "generated_at_label": "11.12.2026, 21:18 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Forex Factory · ff_calendar_thisweek.json",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
-    {
-      "date": "2026-12-10",
-      "time": "14:30",
-      "time_zurich": "2026-12-10T14:30:00+01:00",
-      "title": "Core CPI m/m",
-      "country": "USD",
-      "impact": "High",
-      "impact_de": "hoch",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "14:30",
-      "time_zurich": "2026-12-10T14:30:00+01:00",
-      "title": "Core CPI y/y",
-      "country": "USD",
-      "impact": "High",
-      "impact_de": "hoch",
-      "forecast": "2.9%",
-      "previous": "2.6%"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "14:30",
-      "time_zurich": "2026-12-10T14:30:00+01:00",
-      "title": "CPI m/m",
-      "country": "USD",
-      "impact": "High",
-      "impact_de": "hoch",
-      "forecast": "-0.1%",
-      "previous": "0.4%"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "14:30",
-      "time_zurich": "2026-12-10T14:30:00+01:00",
-      "title": "CPI y/y",
-      "country": "USD",
-      "impact": "High",
-      "impact_de": "hoch",
-      "forecast": "3.7%",
-      "previous": "3.7%"
-    },
     {
       "date": "2026-12-11",
       "time": "08:00",
