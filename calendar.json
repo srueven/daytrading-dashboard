@@ -1,29 +1,42 @@
 {
-  "generated_at": "2026-12-11T21:18:11+01:00",
-  "generated_at_label": "11.12.2026, 21:18 MEZ",
+  "generated_at": "2026-12-14T21:13:11+01:00",
+  "generated_at_label": "14.12.2026, 21:13 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Forex Factory · ff_calendar_thisweek.json",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "time": "08:00",
-      "time_zurich": "2026-12-11T08:00:00+01:00",
-      "title": "GDP m/m",
+      "time_zurich": "2026-12-15T08:00:00+01:00",
+      "title": "Unemployment Rate",
       "country": "GBP",
       "impact": "High",
       "impact_de": "hoch",
-      "forecast": "0.1%",
-      "previous": "0.2%"
+      "forecast": "4.6%",
+      "previous": "4.6%"
     },
     {
-      "date": "2026-12-11",
-      "time": "20:00",
-      "time_zurich": "2026-12-11T20:00:00+01:00",
-      "title": "FOMC Member Waller Speaks",
+      "date": "2026-12-15",
+      "time": "14:30",
+      "time_zurich": "2026-12-15T14:30:00+01:00",
+      "title": "Core PPI m/m",
       "country": "USD",
-      "impact": "Medium",
-      "impact_de": "mittel"
+      "impact": "High",
+      "impact_de": "hoch",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "14:30",
+      "time_zurich": "2026-12-15T14:30:00+01:00",
+      "title": "PPI m/m",
+      "country": "USD",
+      "impact": "High",
+      "impact_de": "hoch",
+      "forecast": "-0.2%",
+      "previous": "0.3%"
     }
   ]
 }
