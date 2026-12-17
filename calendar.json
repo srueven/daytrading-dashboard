@@ -1,43 +1,10 @@
 {
-  "generated_at": "2026-12-16T00:56:17+01:00",
-  "generated_at_label": "16.12.2026, 00:56 MEZ",
+  "generated_at": "2026-12-17T11:42:01+01:00",
+  "generated_at_label": "17.12.2026, 11:42 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Forex Factory · ff_calendar_thisweek.json",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
-    {
-      "date": "2026-12-16",
-      "time": "08:00",
-      "time_zurich": "2026-12-16T08:00:00+01:00",
-      "title": "CPI y/y",
-      "country": "GBP",
-      "impact": "High",
-      "impact_de": "hoch",
-      "forecast": "3.7%",
-      "previous": "3.6%"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "14:30",
-      "time_zurich": "2026-12-16T14:30:00+01:00",
-      "title": "Core Retail Sales m/m",
-      "country": "USD",
-      "impact": "High",
-      "impact_de": "hoch",
-      "forecast": "-0.1%",
-      "previous": "0.6%"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "14:30",
-      "time_zurich": "2026-12-16T14:30:00+01:00",
-      "title": "Retail Sales m/m",
-      "country": "USD",
-      "impact": "High",
-      "impact_de": "hoch",
-      "forecast": "0.0%",
-      "previous": "0.2%"
-    },
     {
       "date": "2026-12-17",
       "time": "13:00",
@@ -108,6 +75,56 @@
       "country": "EUR",
       "impact": "High",
       "impact_de": "hoch"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "04:30",
+      "time_zurich": "2026-12-18T04:30:00+01:00",
+      "title": "BOJ Policy Rate",
+      "country": "JPY",
+      "impact": "High",
+      "impact_de": "hoch",
+      "forecast": "<1.50%",
+      "previous": "<1.25%"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "04:30",
+      "time_zurich": "2026-12-18T04:30:00+01:00",
+      "title": "Monetary Policy Statement",
+      "country": "JPY",
+      "impact": "High",
+      "impact_de": "hoch"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "07:30",
+      "time_zurich": "2026-12-18T07:30:00+01:00",
+      "title": "BOJ Press Conference",
+      "country": "JPY",
+      "impact": "High",
+      "impact_de": "hoch"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "16:00",
+      "time_zurich": "2026-12-18T16:00:00+01:00",
+      "title": "Revised UoM Consumer Sentiment",
+      "country": "USD",
+      "impact": "Medium",
+      "impact_de": "mittel",
+      "forecast": "55.8",
+      "previous": "55.7"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "16:00",
+      "time_zurich": "2026-12-18T16:00:00+01:00",
+      "title": "Revised UoM Inflation Expectations",
+      "country": "USD",
+      "impact": "Medium",
+      "impact_de": "mittel",
+      "previous": "3.5%"
     }
   ]
 }
