@@ -1,85 +1,14 @@
 {
-  "generated_at": "2026-12-17T11:42:01+01:00",
-  "generated_at_label": "17.12.2026, 11:42 MEZ",
+  "generated_at": "2026-12-18T11:11:44+01:00",
+  "generated_at_label": "18.12.2026, 11:11 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Forex Factory · ff_calendar_thisweek.json",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
-      "date": "2026-12-17",
-      "time": "13:00",
-      "time_zurich": "2026-12-17T13:00:00+01:00",
-      "title": "Monetary Policy Summary",
-      "country": "GBP",
-      "impact": "High",
-      "impact_de": "hoch"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "13:00",
-      "time_zurich": "2026-12-17T13:00:00+01:00",
-      "title": "MPC Official Bank Rate Votes",
-      "country": "GBP",
-      "impact": "High",
-      "impact_de": "hoch",
-      "forecast": "5-0-4",
-      "previous": "9-0-0"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "13:00",
-      "time_zurich": "2026-12-17T13:00:00+01:00",
-      "title": "Official Bank Rate",
-      "country": "GBP",
-      "impact": "High",
-      "impact_de": "hoch",
-      "forecast": "4.25%",
-      "previous": "4.00%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "14:15",
-      "time_zurich": "2026-12-17T14:15:00+01:00",
-      "title": "Main Refinancing Rate",
-      "country": "EUR",
-      "impact": "High",
-      "impact_de": "hoch",
-      "forecast": "2.90%",
-      "previous": "2.65%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "14:15",
-      "time_zurich": "2026-12-17T14:15:00+01:00",
-      "title": "Monetary Policy Statement",
-      "country": "EUR",
-      "impact": "High",
-      "impact_de": "hoch"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "14:30",
-      "time_zurich": "2026-12-17T14:30:00+01:00",
-      "title": "Philly Fed Manufacturing Index",
-      "country": "USD",
-      "impact": "Medium",
-      "impact_de": "mittel",
-      "forecast": "12.3",
-      "previous": "6.3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "14:45",
-      "time_zurich": "2026-12-17T14:45:00+01:00",
-      "title": "ECB Press Conference",
-      "country": "EUR",
-      "impact": "High",
-      "impact_de": "hoch"
-    },
-    {
       "date": "2026-12-18",
-      "time": "04:30",
-      "time_zurich": "2026-12-18T04:30:00+01:00",
+      "time": "03:53",
+      "time_zurich": "2026-12-18T03:53:00+01:00",
       "title": "BOJ Policy Rate",
       "country": "JPY",
       "impact": "High",
@@ -89,8 +18,8 @@
     },
     {
       "date": "2026-12-18",
-      "time": "04:30",
-      "time_zurich": "2026-12-18T04:30:00+01:00",
+      "time": "03:53",
+      "time_zurich": "2026-12-18T03:53:00+01:00",
       "title": "Monetary Policy Statement",
       "country": "JPY",
       "impact": "High",
