@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-21T12:22:08+01:00",
-  "generated_at_label": "21.12.2026, 12:22 MEZ",
+  "generated_at": "2026-12-21T21:35:33+01:00",
+  "generated_at_label": "21.12.2026, 21:35 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "Ukraine creating expert platform to counter external influence on government decisions",
-      "source": "ukranews",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2xWbUZZTk0yRTRPekJldEdxM2t6Q2lwNkdZU2cybXB1R1VmRXM5ZGhzUjUwMEc4RVdsVVE3dDA2cWtaR25GdEE2NmV0VWVNdWsxY1BlclZMUGRjZzdoblEwbVFVVlpnNzJEN3pINnllYWUxZm1NVmg0MTU3VzYzSF9SY01NOURlZ2U3WmdxTU14d3laNTN5ZXZET1F4TS1zdDFFaFY0bEFEZEVfeEtRLWQ0cTVNSGFwSktUQ3R2ME1oRklEMzRGaNIBzgFBVV95cUxPZTZtSEdWaU52bDAzdlJZT1BVRWJrZ0R4ZHluNTJOZHA1ME5ZOXd1b2wwLVNkSVV6eGNPMlFCNlk2U0JJR1VPZ1NyVXBHd1VlRjd1QnFVeFhWakZOckM0T2Z2bzdYOG4zOUo3VmhDY0lnNDd5RE82NW1iYmppRVY4V0ZzdWJnXzdiVzdwdFd2ZjA3VXhFVWszTFV0ZHNuWXlOZVRuYWc2OFB2RUpjRmoydjU3SS1XZXRyTVF3RWlGaVowendKb1hBaXVlS3VQZw?oc=5",
-      "published_zurich": "21.12.2026, 11:40 MEZ",
-      "topic": "Ukraine"
-    },
-    {
-      "title": "Iran order third gov't shutdown to save energy, fuel",
-      "source": "The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lVHFqc0M0SThDenpkOWYtdTJCRFFqb3FUdS1RWWpLOFk1elNaOGFJZnR1cy1DVlg1UkVzeHh5VkVBYWdFaV9lUjMtS3VnOXRFMzFuV2UzSjNsd3FHdlc3OGJ0Z2YyMVJzMVE?oc=5",
-      "published_zurich": "21.12.2026, 10:50 MEZ",
-      "topic": "Iran"
-    },
-    {
-      "title": "Kenyans In US Get Reprieve As Judge Blocks Trump Govt's Deportation Rule",
-      "source": "The Kenya Times",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1BvNXhSeTV2N20zRlFETEZ3ZkZWSHBVaXM4OWUxcFFaa2dtQ3N1bl9KR1U3cUI0Wk5nR2ctRWdzT2cweVNieXBpZEhJdEpJeFd2Q0VVbklYeTNFR1c2RzRmQXMxMEp4Ri1XYnRyVWFNVTZCTDBMeG5QLUZHdDdlTjdlZnJodzJETzdKWnI4R1gzZC14VjBtcGZZODRsUkx5dVFTMlZzVkt5cDh2SjZFSA?oc=5",
-      "published_zurich": "21.12.2026, 06:58 MEZ",
+      "title": "Local governments in New York sue Trump over Lake Ontario name",
+      "source": "insauga.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZE82QWZEblJrZzBZUFNxR0FjTjhqNlp0XzJHV1EyVWVsMW9DbVV1MHRQbFFpZWxOZXROSkdhYmVxNS1TbFFfR1B3RVBzXzR1bHoxOERrakxJYUtUR1BnY2oybGs5aFNud29nS3Jpa2RVTkY0T3JOSW5mMDAtX2Q3NXItaTlJRlQ0dUg5UWl4RjA?oc=5",
+      "published_zurich": "21.12.2026, 20:45 MEZ",
       "topic": "Weißes Haus"
     },
     {
-      "title": "China PBOC likely to set yuan midpoint at 6.7104 per dollar: estimate",
+      "title": "US revokes visas for those acting on behalf of China.",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9902492/China-PBOC-likely-to-set-yuan-midpoint-at-67104-per-dollar-estimate.aspx?xy=rss",
-      "published_zurich": "21.12.2026, 01:16 MEZ",
+      "url": "https://www.financialjuice.com/News/9903499/US-revokes-visas-for-those-acting-on-behalf-of-China.aspx?xy=rss",
+      "published_zurich": "21.12.2026, 18:49 MEZ",
       "topic": "China"
     },
     {
-      "title": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
-      "source": "Washington Examiner",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPanNKUklObFFrY25kX1ZBMmcwUTVON3MxUXduVnduT1E0ZnhJbDdWcVVzV3RFRlRwcW1KeDZPSkh6V3BEUHplM2Q3VWVfdHc4WF9IdF9wZTRaSE1VZjlaczdtaTJUcTJMMjNjOEsycW4tcUM2UE0tTHV0WE1fMy12SXVTME0wY293Z3RYTGF1eG9OY2wzdVBUZDhzRnE?oc=5",
-      "published_zurich": "20.12.2026, 22:13 MEZ",
+      "title": "Israel's PM Eisenkot: Iran to be main topic in meeting with Trump.",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9903406/Israels-PM-Eisenkot-Iran-to-be-main-topic-in-meeting-with-Trump.aspx?xy=rss",
+      "published_zurich": "21.12.2026, 17:21 MEZ",
       "topic": "Iran"
+    },
+    {
+      "title": "Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 259.4 mln barrels last week, the lowest level on record.",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9903359/Stocks-of-Crude-oil-in-the-US-Strategic-Petroleum-Reserve-fell-to-2594-mln-barrels-last-week-the-lowest-level-on-record.aspx?xy=rss",
+      "published_zurich": "21.12.2026, 16:41 MEZ",
+      "topic": "Öl"
+    },
+    {
+      "title": "BitGo: Plans to introduce automated migration in Q1 2027 to help clients move bitcoin away from addresses with exposed public keys",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9903176/BitGo-Plans-to-introduce-automated-migration-in-Q1-2027-to-help-clients-move-bitcoin-away-from-addresses-with-exposed-public-keys.aspx?xy=rss",
+      "published_zurich": "21.12.2026, 14:04 MEZ",
+      "topic": "Krypto"
     }
   ]
 }
