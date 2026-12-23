@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-22T19:30:07+01:00",
-  "generated_at_label": "22.12.2026, 19:30 MEZ",
+  "generated_at": "2026-12-23T12:03:13+01:00",
+  "generated_at_label": "23.12.2026, 12:03 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "US military drills near Cuba as Trump steps up pressure on Havana",
-      "source": "Mathrubhumi English",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWC1zSmNnNHY0b2F6TmVYcWpEeEpxVVlCaE1SdFR6a09ZVjJ0V3RwUmQtZFJBRWkyM053ODVfajBSSjNuWHpfSE9uYlR6MzZpNlRnekJtMlBVbnV1YlY0SVg0OEpfek8yeTJITjE0VGxUVHhWdUNKTTFjTENZN2JfaDNRT3BvbGN4c1A0YTVxeVpiX2FPWG5tVFctUlpiaHIzNkJjLVo5TTdpX1IyYU1OeDJmMFVweVhYYkNnRGR6bkhhTThNT0VIQVNucnJRTzk4cTRPMdIB2gFBVV95cUxOWGVGQjluMGRwSUlxY0pSNEdNZUZjdkFQekEyZDRwQlhabGtyV2NPLXdTMGhNZ3A4dkx1dElYNmFZX2VPY1hsRmpRSVFxR2JQXzMwMnE4b1E1czdxbWtWRXBZUnlDUDZWaUw4VGl6UEJ6MjZNM0k3cFIyYkE4b1lDRkdQUGFQQUhxYjFJUExfVTlHc0R5MUpGc0FaMEtlcW5aRFlvdGp3UWpBdXhWd25vOHZSbnh4T2twOTY1TVk5WXhjZ1pfUEYzcjRfRjNmbHdycHMxZy1vdmFGZw?oc=5",
-      "published_zurich": "22.12.2026, 19:22 MEZ",
+      "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlQxNWxNMTFjTU9yUkQ5R0w1Z2lWUkNLTEhOZmR3SHVEUTI4c2FwNi0yeVR3QkliRktVdkJldHphMEctdEhlQzl6VkFSUzhyMjFjUVVMc0huR1lsVzN0NjJfd1pzZzBnaXYyUXJiWk83Q3VkQkxCS3RpY2NhQW1TTjlYVnY?oc=5",
+      "published_zurich": "23.12.2026, 11:00 MEZ",
       "topic": "Weißes Haus"
     },
     {
-      "title": "Treasury WI 20 Yr yield 5.439% before $13 billion auction",
+      "title": "Trump: Chip exports legislation would “likely cause a large-scale trade war, and worse.” - WSJ.",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9905004/Treasury-WI-20-Yr-yield-5439-before-13-billion-auction.aspx?xy=rss",
-      "published_zurich": "22.12.2026, 19:01 MEZ",
-      "topic": "Treasury"
-    },
-    {
-      "title": "Trump: Very close to closing out Iran",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9904969/Trump-Very-close-to-closing-out-Iran.aspx?xy=rss",
-      "published_zurich": "22.12.2026, 18:32 MEZ",
-      "topic": "Iran"
-    },
-    {
-      "title": "China Semiconductor Association urges China to review tariff on US chip products.",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9904700/China-Semiconductor-Association-urges-China-to-review-tariff-on-US-chip-products.aspx?xy=rss",
-      "published_zurich": "22.12.2026, 14:36 MEZ",
+      "url": "https://www.financialjuice.com/News/9905881/Trump-Chip-exports-legislation-would-likely-cause-a-large-scale-trade-war-and-worse---WSJ.aspx?xy=rss",
+      "published_zurich": "23.12.2026, 10:17 MEZ",
       "topic": "Zölle"
     },
     {
-      "title": "Bitmine: alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken.",
+      "title": "Trump: US should only be shielding Blackwell, and future elite chips; should sell China everything else - WSJ.",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9904679/Bitmine-alliance-includes-Bitmine-Anchorage-Digital-BitGo-BNY-Coinbase-Ethereum-Institutional-ETHLabs-Fireblocks-Kraken.aspx?xy=rss",
-      "published_zurich": "22.12.2026, 14:31 MEZ",
-      "topic": "Krypto"
+      "url": "https://www.financialjuice.com/News/9905867/Trump-US-should-only-be-shielding-Blackwell-and-future-elite-chips-should-sell-China-everything-else---WSJ.aspx?xy=rss",
+      "published_zurich": "23.12.2026, 10:16 MEZ",
+      "topic": "China"
+    },
+    {
+      "title": "Netanyahu urges action to topple Iran's government before Eisenkot-Trump talks",
+      "source": "Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYU1JT3QydFRjNGlieUUxT2daLWpQNWFfcmZSclB4dlY3YWFtUW1nZEUySHFONjB5ZGlzT2hQaVpSU0dpdWVYNnp0UWR6TmNpbDhXRUdDeVdTTXdLM0dwQzhIUGxMcmNWcUo4VDY0UnU0aEJRbUFfeWZxWWkxQ1B5OVFKMUc2SHFaTzEwbkdlZEdfTHRCMHBabUhlUDNoSnp1enRaUkxFeUk1SERnM3JQMFpnU0t0OWM?oc=5",
+      "published_zurich": "23.12.2026, 10:07 MEZ",
+      "topic": "Iran"
+    },
+    {
+      "title": "Russia's ties with Afghanistan could undermine counterterrorism, expert warns",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zeW05dmY5U0hleUpOZTlraXd3STFQdVVsYTQ5Wm5pbm5rRkFadDVtbVp4SVRaTWRKb0ZMa2w5NHA5U0FXRUFZWmtjUDNkVnl0NHhEWWRXUDhYTEFjcVRr?oc=5",
+      "published_zurich": "23.12.2026, 08:26 MEZ",
+      "topic": "Ukraine"
     }
   ]
 }
