@@ -1,23 +1,37 @@
 {
-  "generated_at": "2026-12-23T12:03:13+01:00",
-  "generated_at_label": "23.12.2026, 12:03 MEZ",
+  "generated_at": "2026-12-23T19:25:26+01:00",
+  "generated_at_label": "23.12.2026, 19:25 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
-      "source": "NPR",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlQxNWxNMTFjTU9yUkQ5R0w1Z2lWUkNLTEhOZmR3SHVEUTI4c2FwNi0yeVR3QkliRktVdkJldHphMEctdEhlQzl6VkFSUzhyMjFjUVVMc0huR1lsVzN0NjJfd1pzZzBnaXYyUXJiWk83Q3VkQkxCS3RpY2NhQW1TTjlYVnY?oc=5",
-      "published_zurich": "23.12.2026, 11:00 MEZ",
-      "topic": "Weißes Haus"
+      "title": "Israel’s New Government and the Iran Clock",
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MbTdpZlh3RlpGeWd3Qll1OVpCY1JkRzZYTXZ3RGVhWW1GTVhndENKR25PZFdPOW9iZFhndkJ5eXhacGpDdmNKQ19FV0lHc3ZzcEVUZmx6c1RlY0ZobjB3ei1WVHotSUprbTBBX252SzFNb0hhcFpXei1BVTFSTzQ?oc=5",
+      "published_zurich": "23.12.2026, 19:02 MEZ",
+      "topic": "Iran"
     },
     {
-      "title": "Trump: Chip exports legislation would “likely cause a large-scale trade war, and worse.” - WSJ.",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9905881/Trump-Chip-exports-legislation-would-likely-cause-a-large-scale-trade-war-and-worse---WSJ.aspx?xy=rss",
-      "published_zurich": "23.12.2026, 10:17 MEZ",
+      "title": "Beyond the Tariff Break: Government Contracts and National Security Risks in the Section 232 UAS Onshoring Program Under Proclamation 11055",
+      "source": "Regulatory Oversight",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNakpLRmpEYmxQRGR2Uk8wSi1GRmp4cy00RXVtNWZSbC1hbEFxRnJZX0pKMF85eXRJZWRac1VkdVp2bWpranhXTFdHVWlEZ3FZVm1OaDFWX1lSU0VrU1cwVmVMMDBfX1NnRFc1S3pWaGtqcHdaZUttTUxEbHJwb01RdU9qX1dTZTB4OFVPMTA1QnZYRGNMN01xSEhmamtHZnF4aEgtdkkzenhCQ1hPdWNHUElZWXZVVjhCNzliSk9xY1BibjZXc0p1eTRndTg4b05SMVNLNmNWR1hDcG1qSG1oOFZDTFVneE5mRUY0TGhLY2xOYXBlWS1YUDBYN3BxaUxrM0VZZUNncVdUUnc4SlpXUw?oc=5",
+      "published_zurich": "23.12.2026, 18:25 MEZ",
       "topic": "Zölle"
+    },
+    {
+      "title": "Iraq's Deputy Oil Minister for Gas: Iraq exported 3.8m b/d of crude oil in November. Attacks on oil tankers at Iraq's ports affect oil revenues.",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9906377/Iraqs-Deputy-Oil-Minister-for-Gas-Iraq-exported-38m-bd-of-crude-oil-in-November-Attacks-on-oil-tankers-at-Iraqs-ports-affect-oil-revenues.aspx?xy=rss",
+      "published_zurich": "23.12.2026, 18:13 MEZ",
+      "topic": "Öl"
+    },
+    {
+      "title": "Trump Accuses Netanyahu of Undermining Israel’s New Government After Eisenkot Meeting",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTEk3VkhyZmdIX3VZd2JRNzJhQnBEaHU2eDVhTUthbnBaYjJuSUNodFRvUE1yajlmU0VEX204SndCbDBtcGhwSEVtS0xVTDVlS0NfNWlSbGJVWmFxQUM3TFpQUEhITW1tcVRWVkhCTlRhalNQRk1fMmNnYmFlTHhYWTJZSWZiWmlMUDk1a19QdzlOMVZwWEo4NFh2QkZiM3JjQzJjeHhRWjRvWUY3ZXI1MGd1cHhsTlF4TGU5Z3Q1RnQ2ZE9QTWlXZnl0bkxPanRlWElqc1JSbHV6Ul84WDJ3NERkMVRwdDVyZmFQSzZsdzN0MzNDUVJj0gH8AUFVX3lxTE14RDV3dnlwbExsRldoUGVqcDAyZE82bk5vbkdPMGM1QzItOGVkMDh3dlBXOWxjbmVCanZKb1c5NmRJUnRDZnEzSEszV0VnNnFOOUpuSlp0S3V1SXByRFlwUllhVEdLWnZVYUJKSTkwcDBqbXd0eHU1dlNkMXB1RnVkMmxhc2pLWjZyY0dFRGJWcXg2VzNUU2gyWVIzLWdqbjZoQU5nSXd4UWpFRThlN3E4dU13cHRVWWVzX1RyUGt3TzRrbTRfSzVSeV9CejVOXzFrQ3pZMUhJYUo5dU44MEFCVlZjWXJteEJLU2RhU3dWWHlwWldZdkRCQkNadw?oc=5",
+      "published_zurich": "23.12.2026, 18:04 MEZ",
+      "topic": "Weißes Haus"
     },
     {
       "title": "Trump: US should only be shielding Blackwell, and future elite chips; should sell China everything else - WSJ.",
@@ -25,20 +39,6 @@
       "url": "https://www.financialjuice.com/News/9905867/Trump-US-should-only-be-shielding-Blackwell-and-future-elite-chips-should-sell-China-everything-else---WSJ.aspx?xy=rss",
       "published_zurich": "23.12.2026, 10:16 MEZ",
       "topic": "China"
-    },
-    {
-      "title": "Netanyahu urges action to topple Iran's government before Eisenkot-Trump talks",
-      "source": "Yeni Safak English",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYU1JT3QydFRjNGlieUUxT2daLWpQNWFfcmZSclB4dlY3YWFtUW1nZEUySHFONjB5ZGlzT2hQaVpSU0dpdWVYNnp0UWR6TmNpbDhXRUdDeVdTTXdLM0dwQzhIUGxMcmNWcUo4VDY0UnU0aEJRbUFfeWZxWWkxQ1B5OVFKMUc2SHFaTzEwbkdlZEdfTHRCMHBabUhlUDNoSnp1enRaUkxFeUk1SERnM3JQMFpnU0t0OWM?oc=5",
-      "published_zurich": "23.12.2026, 10:07 MEZ",
-      "topic": "Iran"
-    },
-    {
-      "title": "Russia's ties with Afghanistan could undermine counterterrorism, expert warns",
-      "source": "The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zeW05dmY5U0hleUpOZTlraXd3STFQdVVsYTQ5Wm5pbm5rRkFadDVtbVp4SVRaTWRKb0ZMa2w5NHA5U0FXRUFZWmtjUDNkVnl0NHhEWWRXUDhYTEFjcVRr?oc=5",
-      "published_zurich": "23.12.2026, 08:26 MEZ",
-      "topic": "Ukraine"
     }
   ]
 }
