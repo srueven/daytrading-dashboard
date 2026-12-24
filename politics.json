@@ -1,23 +1,37 @@
 {
-  "generated_at": "2026-12-24T12:04:21+01:00",
-  "generated_at_label": "24.12.2026, 12:04 MEZ",
+  "generated_at": "2026-12-24T19:04:28+01:00",
+  "generated_at_label": "24.12.2026, 19:04 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "Digital Government Capacity Linked to Better Health in China, Study Finds",
-      "source": "Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWhMNXJFMHUzcUdzTWpxTXpUQkZpVDdac0Yyd25jeVQ0dThmMTVPMWdhcHpLYlFELTVtV3dPVlBvQUl2VE9HNFRodF9MV1owalZaVFFlRGo2SnFvZmQ2R3pGS1ZrRllrWmF5WGxCRDVuc2s3ZGt5TmJOeEppODBNZm92MVAyWVgxNDJSVnRqd0xhNHF4VFh5ZVZsaTc0UQ?oc=5",
-      "published_zurich": "24.12.2026, 10:50 MEZ",
+      "title": "White House: Trump signed a presidential memorandum directing his administration to identify presidential authorities available to defend American white-collar jobs from offshoring",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9907596/White-House-Trump-signed-a-presidential-memorandum-directing-his-administration-to-identify-presidential-authorities-available-to-defend-American-white-collar-jobs-from-offshoring.aspx?xy=rss",
+      "published_zurich": "24.12.2026, 18:31 MEZ",
+      "topic": "Weißes Haus"
+    },
+    {
+      "title": "Putin: Have not received a proposal for an extended holiday ceasefire. Taking control of the rest of Donetsk is a tough task for Russia",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9907555/Putin-Have-not-received-a-proposal-for-an-extended-holiday-ceasefire-Taking-control-of-the-rest-of-Donetsk-is-a-tough-task-for-Russia.aspx?xy=rss",
+      "published_zurich": "24.12.2026, 17:14 MEZ",
+      "topic": "Ukraine"
+    },
+    {
+      "title": "Russia's Gazprom: Supplied 39.5 billion cubic metres of gas to China via power of Siberia in 2026",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9907435/Russias-Gazprom-Supplied-395-billion-cubic-metres-of-gas-to-China-via-power-of-Siberia-in-2026.aspx?xy=rss",
+      "published_zurich": "24.12.2026, 14:36 MEZ",
       "topic": "China"
     },
     {
-      "title": "Premier: Government discussing matter of appointing Armenia representatives to “Trump Route” project development company directors’ board",
-      "source": "NEWS.am",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YRmRoZ19Ka1B3SXNIQjhlakpuWExjX0ctdUxSVmI0N0Z0UDBKbzN1RExBTFpGRTRIcXJvUTRZNm1wd1llbmc?oc=5",
-      "published_zurich": "24.12.2026, 10:16 MEZ",
-      "topic": "Weißes Haus"
+      "title": "From real estate to crypto, Trump blurs line between public office and private profit",
+      "source": "Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM2xhNGtkbW5OVGEtMnlmTVZaejJzbVRyTHkwMjRGTTBua3huajk1MHd3dWhrb2NFdGdaZTNYYTNBay1GRTNxTHlHWE1YYU1ncEV1czUxZXpVaVRVbFoyRjlYZDdWbjNSaUp2YkZEdERtYzZDbll6bFAxbnZnaDU2c2pxTDNubVRrUDJxM1czdzJYREtXTGozLWtzWHpFc1RUNnY1QWo5Yk1USUhna2lUSE1WXzFLcWZXZTNJbW5Za2lnMl9YdXZIUlNWc0tmSXpBS1ZGakVkNndNd0lfXy1aX25PbWNkSHFp?oc=5",
+      "published_zurich": "24.12.2026, 12:42 MEZ",
+      "topic": "Krypto"
     },
     {
       "title": "Iran Government submits 2027 budget bill to parliament, assumes $85/bbl oil price: Sources",
@@ -25,20 +39,6 @@
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaEd3c2d3UkNwLTlOUWNXUFdjVlZBOU9sMHBDQ2thS2VaZWI0Q003dnphQkFYSTVuX2duN2tpNlc1WXVfdkFZbGpOazMzUjU1bXh1bWdkcVVlOTFSS3p1cDNud19obHhfUFpPR1diNUJOLWw4VXFEN0VrSHZCeVlpYlpHLXBpMmV5NVo4SkI3MW13aEhFRllBdUQydkFLSDhGdVBZMC1KU1hnaGVSQzhyT0xYNXhZb3d3VGpGNkJ5Qkh2X1FiNmFxY1Q0RkY1TDA5b1lacUdhVXVJSDJuWU5mVHFKSng3Tlk0MTBDRUhRNA?oc=5",
       "published_zurich": "24.12.2026, 06:49 MEZ",
       "topic": "Öl"
-    },
-    {
-      "title": "China commerce ministry: China, US prolong trade deal by six months to July 10",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9907047/China-commerce-ministry-China-US-prolong-trade-deal-by-six-months-to-July-10.aspx?xy=rss",
-      "published_zurich": "24.12.2026, 05:32 MEZ",
-      "topic": "Zölle"
-    },
-    {
-      "title": "Trump: expect Ukraine and Russia to fully uphold their commitments during ceasefire",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9906742/Trump-expect-Ukraine-and-Russia-to-fully-uphold-their-commitments-during-ceasefire.aspx?xy=rss",
-      "published_zurich": "24.12.2026, 00:39 MEZ",
-      "topic": "Ukraine"
     }
   ]
 }
