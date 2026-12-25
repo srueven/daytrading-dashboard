@@ -1,29 +1,36 @@
 {
-  "generated_at": "2026-12-25T12:14:32+01:00",
-  "generated_at_label": "25.12.2026, 12:14 MEZ",
+  "generated_at": "2026-12-25T19:04:49+01:00",
+  "generated_at_label": "25.12.2026, 19:04 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "Kremlin on Russia's defense ministry accusing Ukraine of multiple ceasefire breaches: ceasefire is effective, hopes future pauses in fighting succeed",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9907937/Kremlin-on-Russias-defense-ministry-accusing-Ukraine-of-multiple-ceasefire-breaches-ceasefire-is-effective-hopes-future-pauses-in-fighting-succeed.aspx?xy=rss",
-      "published_zurich": "25.12.2026, 10:45 MEZ",
-      "topic": "Ukraine"
-    },
-    {
-      "title": "China foreign ministry on Trump planning to sign chip bill into law: urges US not to enact legislation or China will firmly respond",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9907910/China-foreign-ministry-on-Trump-planning-to-sign-chip-bill-into-law-urges-US-not-to-enact-legislation-or-China-will-firmly-respond.aspx?xy=rss",
-      "published_zurich": "25.12.2026, 08:08 MEZ",
+      "title": "China and Balochistan Government Launch Distribution of 100,000 School Kits",
+      "source": "Balochistan Pulse",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DNVJSa0ZqYkU1dHF4ZDZKZ3c3UlhOSDhOTnNZYTNFd0xEbGw0aTlNemdPa0lqMnNkUVpsVHhwTlF6d1VQS2Z1bVJacFVOaUJuY19KMTVPMXppVkhNdVdkUWhVYlNwY2J2cDZCZC1XVGVOR3pt0gF0QVVfeXFMTkM1UlJrRmpiRTV0cXhkNkpndzdSWE5IOE5Oc1lhM0V3TERsbDRpOU16Z09rSWoyc2RRWmxUeHBOUXp3VVBLZnVtUlpwVU5pQm5jX0oxNU8xemlWSE11V2RRaFViU3BjYnZwNkJkLVdUZU5Hem0?oc=5",
+      "published_zurich": "25.12.2026, 18:49 MEZ",
       "topic": "China"
     },
     {
-      "title": "Israeli prime minister reaffirms government’s commitment to Trump’s Gaza plan",
-      "source": "A News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2toTnA2OUFxXzhicW15WHJTNzZFVXFQNTMybl9xNWNGODN1U3NpU21FaDNwZ0ZMLWN5QXVuN1d2Q3FqMnZ1aWh3R0JhZjVOdGhDTGZJMENnc0VSb2FIclRibkxVMjlsSFI5U0dBeEZ4QVlEb2o0TnBVamM4azkybkZLRUJjNVUzNS1GYzF5M3pJSHBXMnRPS3gteGNmbXFVM3dKYmI2Y293WExCWmFLS2NGWFRaWTdv0gG-AUFVX3lxTE1falE4bHo3RHp5eFdVbDBEbEM1dXdZTmdWNUNMcGlEVVNqV0Z5Mi1oMlRVc3ZJeDNwcnpSUGdQajBvZnJ6bnRMaE45cmZ2YzdyTjNxVGhibm1XNm9haXhBMTgtejhhb1l0YVBLeFZaRVg3UHJaVUhldzNndE9kUmVXbFVTQ1dkNjhlQ2JSb0RBNzBxZ2JmR3Q5QjI4WnRsMUd5UGtzcnZNckR1ZlBpTlNab0lKRTNwT0FTMmFjWXc?oc=5",
-      "published_zurich": "25.12.2026, 06:32 MEZ",
+      "title": "Netanyahu Calls Eisenkot Government 'Dangerous,' Says He Was Ready to Strike Iran Alone",
+      "source": "صحيفة سبق الإلكترونية",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcGQwZU5Fc3B5VlFZSlJaZlVBR2lmNXJZbTVGbFBXU0E1MlkwVldLMWpUZVFMaVVKOVZDZFVMZlNub3RHUl9BVEFOcVd5ZmpyVXk5ZHRpV3Z5NVhpWlBaLTFGbFBwb2JmWW5JeURKMUotYTY2enpFMTdYQjlwZjRlOWIyOFB5dFlyOWFBOXNhR2lnemNqSUN0WGFxUnN5V3YyOU9CMGtYWTVUQQ?oc=5",
+      "published_zurich": "25.12.2026, 18:05 MEZ",
+      "topic": "Iran"
+    },
+    {
+      "title": "US European command: Christmas truce between Russia and Ukraine is holding",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9908018/US-European-command-Christmas-truce-between-Russia-and-Ukraine-is-holding.aspx?xy=rss",
+      "published_zurich": "25.12.2026, 14:56 MEZ",
+      "topic": "Ukraine"
+    },
+    {
+      "title": "Trump has spent two years weakening Cuba’s government. Now what?",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWER0aHFHZE1uV1BwMHN0R2FLSnJGZEdOSGVScmZ5U2QwcklzRWExa0stSVpkQXM4MGFPbmNPOVlVRm9KOGppYVp3T0E5YUZRNjhwai1uTWh1Uy1mN0VUVm1lck5MbmNKNmYzRmVYRlNuRmJTMUlOZHItcElKM3Rwc29VT3YtbnFMb0JZeTlzWEU5WFlzS2U2Ul85eERaTENqel9YWXRQVnhINlFxSWdmeGVRVHhoNk5pZjJtWm5raw?oc=5",
+      "published_zurich": "25.12.2026, 11:01 MEZ",
       "topic": "Weißes Haus"
     },
     {
@@ -32,13 +39,6 @@
       "url": "https://www.financialjuice.com/News/9907755/Trump-just-signed-papers-imposing-100-tariff-on-anthracite-coal-imports-that-will-boost-US-coal-mines.aspx?xy=rss",
       "published_zurich": "25.12.2026, 01:08 MEZ",
       "topic": "Zölle"
-    },
-    {
-      "title": "US Treasury Secretary Bessent: The Strait of Hormuz is open for all except Iran.",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9907682/US-Treasury-Secretary-Bessent-The-Strait-of-Hormuz-is-open-for-all-except-Iran.aspx?xy=rss",
-      "published_zurich": "24.12.2026, 20:31 MEZ",
-      "topic": "Iran"
     }
   ]
 }
