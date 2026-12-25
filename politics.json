@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-24T19:04:28+01:00",
-  "generated_at_label": "24.12.2026, 19:04 MEZ",
+  "generated_at": "2026-12-25T12:14:32+01:00",
+  "generated_at_label": "25.12.2026, 12:14 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "White House: Trump signed a presidential memorandum directing his administration to identify presidential authorities available to defend American white-collar jobs from offshoring",
+      "title": "Kremlin on Russia's defense ministry accusing Ukraine of multiple ceasefire breaches: ceasefire is effective, hopes future pauses in fighting succeed",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9907596/White-House-Trump-signed-a-presidential-memorandum-directing-his-administration-to-identify-presidential-authorities-available-to-defend-American-white-collar-jobs-from-offshoring.aspx?xy=rss",
-      "published_zurich": "24.12.2026, 18:31 MEZ",
-      "topic": "Weißes Haus"
-    },
-    {
-      "title": "Putin: Have not received a proposal for an extended holiday ceasefire. Taking control of the rest of Donetsk is a tough task for Russia",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9907555/Putin-Have-not-received-a-proposal-for-an-extended-holiday-ceasefire-Taking-control-of-the-rest-of-Donetsk-is-a-tough-task-for-Russia.aspx?xy=rss",
-      "published_zurich": "24.12.2026, 17:14 MEZ",
+      "url": "https://www.financialjuice.com/News/9907937/Kremlin-on-Russias-defense-ministry-accusing-Ukraine-of-multiple-ceasefire-breaches-ceasefire-is-effective-hopes-future-pauses-in-fighting-succeed.aspx?xy=rss",
+      "published_zurich": "25.12.2026, 10:45 MEZ",
       "topic": "Ukraine"
     },
     {
-      "title": "Russia's Gazprom: Supplied 39.5 billion cubic metres of gas to China via power of Siberia in 2026",
+      "title": "China foreign ministry on Trump planning to sign chip bill into law: urges US not to enact legislation or China will firmly respond",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9907435/Russias-Gazprom-Supplied-395-billion-cubic-metres-of-gas-to-China-via-power-of-Siberia-in-2026.aspx?xy=rss",
-      "published_zurich": "24.12.2026, 14:36 MEZ",
+      "url": "https://www.financialjuice.com/News/9907910/China-foreign-ministry-on-Trump-planning-to-sign-chip-bill-into-law-urges-US-not-to-enact-legislation-or-China-will-firmly-respond.aspx?xy=rss",
+      "published_zurich": "25.12.2026, 08:08 MEZ",
       "topic": "China"
     },
     {
-      "title": "From real estate to crypto, Trump blurs line between public office and private profit",
-      "source": "Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM2xhNGtkbW5OVGEtMnlmTVZaejJzbVRyTHkwMjRGTTBua3huajk1MHd3dWhrb2NFdGdaZTNYYTNBay1GRTNxTHlHWE1YYU1ncEV1czUxZXpVaVRVbFoyRjlYZDdWbjNSaUp2YkZEdERtYzZDbll6bFAxbnZnaDU2c2pxTDNubVRrUDJxM1czdzJYREtXTGozLWtzWHpFc1RUNnY1QWo5Yk1USUhna2lUSE1WXzFLcWZXZTNJbW5Za2lnMl9YdXZIUlNWc0tmSXpBS1ZGakVkNndNd0lfXy1aX25PbWNkSHFp?oc=5",
-      "published_zurich": "24.12.2026, 12:42 MEZ",
-      "topic": "Krypto"
+      "title": "Israeli prime minister reaffirms government’s commitment to Trump’s Gaza plan",
+      "source": "A News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2toTnA2OUFxXzhicW15WHJTNzZFVXFQNTMybl9xNWNGODN1U3NpU21FaDNwZ0ZMLWN5QXVuN1d2Q3FqMnZ1aWh3R0JhZjVOdGhDTGZJMENnc0VSb2FIclRibkxVMjlsSFI5U0dBeEZ4QVlEb2o0TnBVamM4azkybkZLRUJjNVUzNS1GYzF5M3pJSHBXMnRPS3gteGNmbXFVM3dKYmI2Y293WExCWmFLS2NGWFRaWTdv0gG-AUFVX3lxTE1falE4bHo3RHp5eFdVbDBEbEM1dXdZTmdWNUNMcGlEVVNqV0Z5Mi1oMlRVc3ZJeDNwcnpSUGdQajBvZnJ6bnRMaE45cmZ2YzdyTjNxVGhibm1XNm9haXhBMTgtejhhb1l0YVBLeFZaRVg3UHJaVUhldzNndE9kUmVXbFVTQ1dkNjhlQ2JSb0RBNzBxZ2JmR3Q5QjI4WnRsMUd5UGtzcnZNckR1ZlBpTlNab0lKRTNwT0FTMmFjWXc?oc=5",
+      "published_zurich": "25.12.2026, 06:32 MEZ",
+      "topic": "Weißes Haus"
     },
     {
-      "title": "Iran Government submits 2027 budget bill to parliament, assumes $85/bbl oil price: Sources",
-      "source": "IranOilGas",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaEd3c2d3UkNwLTlOUWNXUFdjVlZBOU9sMHBDQ2thS2VaZWI0Q003dnphQkFYSTVuX2duN2tpNlc1WXVfdkFZbGpOazMzUjU1bXh1bWdkcVVlOTFSS3p1cDNud19obHhfUFpPR1diNUJOLWw4VXFEN0VrSHZCeVlpYlpHLXBpMmV5NVo4SkI3MW13aEhFRllBdUQydkFLSDhGdVBZMC1KU1hnaGVSQzhyT0xYNXhZb3d3VGpGNkJ5Qkh2X1FiNmFxY1Q0RkY1TDA5b1lacUdhVXVJSDJuWU5mVHFKSng3Tlk0MTBDRUhRNA?oc=5",
-      "published_zurich": "24.12.2026, 06:49 MEZ",
-      "topic": "Öl"
+      "title": "Trump: just signed papers imposing 100% tariff on anthracite coal imports that will boost US coal mines",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9907755/Trump-just-signed-papers-imposing-100-tariff-on-anthracite-coal-imports-that-will-boost-US-coal-mines.aspx?xy=rss",
+      "published_zurich": "25.12.2026, 01:08 MEZ",
+      "topic": "Zölle"
+    },
+    {
+      "title": "US Treasury Secretary Bessent: The Strait of Hormuz is open for all except Iran.",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9907682/US-Treasury-Secretary-Bessent-The-Strait-of-Hormuz-is-open-for-all-except-Iran.aspx?xy=rss",
+      "published_zurich": "24.12.2026, 20:31 MEZ",
+      "topic": "Iran"
     }
   ]
 }
