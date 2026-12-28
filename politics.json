@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-28T13:40:22+01:00",
-  "generated_at_label": "28.12.2026, 13:40 MEZ",
+  "generated_at": "2026-12-29T00:35:20+01:00",
+  "generated_at_label": "29.12.2026, 00:35 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "Ukraine wants to return children born abroad to the registries: government approved the bill",
-      "source": "Судово-юридична газета",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcEdkUXVGemJMR01GYXFtdzVIejhaQWk3SHg1ZzFPOXdsTi1KQS1VQ3BWRGgyRDNISFhkQ2xkVXF1OHlnVmcwRzY1ajhrZ05QOHdyZXp2QncwdlRYSWVkeXh3Q0tGeF8xSEVNcXJwLWdVN3VDVVphWXhGVkVhc2Z6WlI2QWRMLVdrT05Zci00RnlwVXpadElPaDVBY0JGQjA0ajhvYURuUkdjeHkzYXFkR0EyUGNkblZVUzdTSndrcDl5UFZ3MUtWbDRwWmc?oc=5",
-      "published_zurich": "28.12.2026, 12:56 MEZ",
-      "topic": "Ukraine"
-    },
-    {
-      "title": "Third Week of Anti-Government Protests Begins in Israel as Trump Confronts Global Military Challenges",
-      "source": "CBN.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWhpdWNQQ0MxRFFxc1ZhM282MHplX0txajRibHE1NUF0emptVTVCZW1HdC1ZcW43bkx0UEY0djkwUDUtLUtZMVR4ZUFwbDlBVXdXU2hPZkVsbjlqeXFIQ24tMDdzNS00cFZCYXU5enFRLWtZN0dGazgwSFVHZUFpdnVJVzZDLUJ4Snc2UEJnLVNWUEloSGhCOUN2Ymg3X0wwQk16aHJEZl8xbW96MHc?oc=5",
-      "published_zurich": "28.12.2026, 11:12 MEZ",
+      "title": "Why did Trump strike Cuba now?",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sWDVodDJYUVNsQ0dWVXpzU2g5UF9ZOTl2UmJ1SXNPWHQ2N3MzdFNERjM1dXpEM1plcU1vUkQtamJJQk9zUUszOHQ5Y2M1NFpMdTdnd21vRlVrWW1nSzMtMzZMcTdRVzFLaFV1RjhscVRIcVFfNXFfV0Fub9IBgAFBVV95cUxPajNPa3RnZkQzOU96WU45STlNbDM3MGM3TFBOMnFqSkhkcEY1S29XdEdpYnRmT2wwZUZMeHNGcUl6a29xc0hkT1owTTRURWRTUDVDTkJRZ1FDVWlLOFNnWDhIb2hfWXFVZ0lEWThwcHBPT3FOV2tmOE9GLXJYX2MxZg?oc=5",
+      "published_zurich": "28.12.2026, 23:40 MEZ",
       "topic": "Weißes Haus"
     },
     {
-      "title": "'Unprovoked act of aggression': Iran and Russia blast US government's strike on Cuba",
+      "title": "Cuba Strike and China Trade Tensions Rattle Markets - US Market Wrap",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909690/Cuba-Strike-and-China-Trade-Tensions-Rattle-Markets---US-Market-Wrap.aspx?xy=rss",
+      "published_zurich": "28.12.2026, 22:07 MEZ",
+      "topic": "China"
+    },
+    {
+      "title": "Brent crude futures settle at $90.15/bbl, down 65 cents, 0.72%",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909647/Brent-crude-futures-settle-at-9015bbl-down-65-cents-072.aspx?xy=rss",
+      "published_zurich": "28.12.2026, 20:53 MEZ",
+      "topic": "Öl"
+    },
+    {
+      "title": "Government must be honest about threats Russia poses to Britain, experts say",
+      "source": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDFUZ2NNZ1VpSkV2c0FZWlVZMmVtOWZ5STBWWklsNHVoaVlJdURFYUpkb0VxeThfNDZjZzJZaXRZdDUtYnUzWllPYm5FUTQ4dTM0WTUxekh4b2xaaUE0REQwVll3TVlFM0Z2REdrV2FTeXRXcFVJMl84bUFjVmJHdXliUFFSOThmV0JGbHV3RFZQb3ZvUEZjSkg0dE5wRmJDQU9zUEVITGVOemFVM1E?oc=5",
+      "published_zurich": "28.12.2026, 20:01 MEZ",
+      "topic": "Ukraine"
+    },
+    {
+      "title": "'Unprovoked act of aggression': Iran, China and Russia blast US government's strike on Cuba",
       "source": "LBC",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxQzdDc0tobHZ6Vmh2VnBfZUliRmxQWDJxWFROWkhIcm9FOTRfWHJLVGRzdWttd2FCSk0xcXhaclhPQXV2X0hDUW91aURpVTFycXlZaThOcWtmVkh1RFpzRzhYQUpyUTBEUVpNWTBxTTFSSE0?oc=5",
       "published_zurich": "28.12.2026, 11:00 MEZ",
       "topic": "Iran"
-    },
-    {
-      "title": "Russia: US wants EU in Ukraine talks, stalling next round - IFX",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909090/Russia-US-wants-EU-in-Ukraine-talks-stalling-next-round---IFX.aspx?xy=rss",
-      "published_zurich": "28.12.2026, 10:48 MEZ",
-      "topic": "Ukraine"
-    },
-    {
-      "title": "China's Mao: US chip bills contradict understanding of Xi and Trump",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9908927/Chinas-Mao-US-chip-bills-contradict-understanding-of-Xi-and-Trump.aspx?xy=rss",
-      "published_zurich": "28.12.2026, 08:14 MEZ",
-      "topic": "China"
     }
   ]
 }
