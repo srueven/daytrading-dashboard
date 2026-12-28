@@ -1,18 +1,8 @@
 {
-  "generated_at": "2026-12-25T12:14:32+01:00",
-  "generated_at_label": "25.12.2026, 12:14 MEZ",
+  "generated_at": "2026-12-28T13:40:22+01:00",
+  "generated_at_label": "28.12.2026, 13:40 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Forex Factory · ff_calendar_thisweek.json",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-  "events": [
-    {
-      "date": "2026-12-25",
-      "time": "14:00",
-      "time_zurich": "2026-12-25T14:00:00+01:00",
-      "title": "Bank Holiday",
-      "country": "USD",
-      "impact": "Holiday",
-      "impact_de": "feiertag"
-    }
-  ]
+  "events": []
 }
