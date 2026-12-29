@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-29T12:50:42+01:00",
-  "generated_at_label": "29.12.2026, 12:50 MEZ",
+  "generated_at": "2026-12-29T20:23:45+01:00",
+  "generated_at_label": "29.12.2026, 20:23 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
-      "published_zurich": "29.12.2026, 11:46 MEZ",
-      "topic": "Weißes Haus"
-    },
-    {
-      "title": "Iran's Foreign Minister: Misunderstandings occurred between Tehran and baghdad but Iran's position is clear - State Media.",
+      "title": "Treasury WI 7y yield 4.970% before the $44 billion auction",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9910237/Irans-Foreign-Minister-Misunderstandings-occurred-between-Tehran-and-baghdad-but-Irans-position-is-clear---State-Media.aspx?xy=rss",
-      "published_zurich": "29.12.2026, 09:41 MEZ",
-      "topic": "Iran"
+      "url": "https://www.financialjuice.com/News/9910735/Treasury-WI-7y-yield-4970-before-the-44-billion-auction.aspx?xy=rss",
+      "published_zurich": "29.12.2026, 19:00 MEZ",
+      "topic": "Treasury"
     },
     {
-      "title": "Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November",
+      "title": "Unless China approves the appointment of consul general in Chongqing, no approval for successor to consul general in Osaka - Nikkei.",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9910120/Russia-SP-Global-December-manufacturing-PMI-at-519-Versus-489-in-November.aspx?xy=rss",
-      "published_zurich": "29.12.2026, 07:00 MEZ",
-      "topic": "Ukraine"
-    },
-    {
-      "title": "Trump Follows Xi Jinping With Government Stakes in 41 Companies",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdURzOTgwZ0l5ZTQxQXNYZDlHZjBvcHJhY3ZHT1g3SVFWd3FSY3ZEVThnNmQ1YW10c0FpQ0FlVUc1T3J4Y1kxT21sM2RsVlFMMjkxNTRBMmNIblBJLTFpUjh5LXJvVmphQ2YxUjQ5a2MtTW5KVWN0UzNuOG1jU3NCckxZZDRNR3dUVlFnSzB3?oc=5",
-      "published_zurich": "29.12.2026, 05:56 MEZ",
+      "url": "https://www.financialjuice.com/News/9910734/Unless-China-approves-the-appointment-of-consul-general-in-Chongqing-no-approval-for-successor-to-consul-general-in-Osaka---Nikkei.aspx?xy=rss",
+      "published_zurich": "29.12.2026, 18:55 MEZ",
       "topic": "China"
     },
     {
-      "title": "Brent crude futures settle at $90.15/bbl, down 65 cents, 0.72%",
+      "title": "Trump is still weighing combat ops in Iran in the next few weeks - Axios.",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909647/Brent-crude-futures-settle-at-9015bbl-down-65-cents-072.aspx?xy=rss",
-      "published_zurich": "28.12.2026, 20:53 MEZ",
-      "topic": "Öl"
+      "url": "https://www.financialjuice.com/News/9910648/Trump-is-still-weighing-combat-ops-in-Iran-in-the-next-few-weeks---Axios.aspx?xy=rss",
+      "published_zurich": "29.12.2026, 16:54 MEZ",
+      "topic": "Iran"
+    },
+    {
+      "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+      "published_zurich": "29.12.2026, 16:47 MEZ",
+      "topic": "Weißes Haus"
+    },
+    {
+      "title": "Burundi's government complains that Russia is recruiting its citizens for war in Ukraine",
+      "source": "Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NTzR1NHFaOTRVUjlDY2g4VHF4enlRNlJ4cVRhR1BfaXhkdk00R2FacXZVNDN4eTRIU0pkQ0pwU0RKeVZpVlg1REo1V0FIREpNLS1yblZSdy16LVhuU01EM0dBeHrSAXBBVV95cUxPRnhkemc1a0ZNVE4wcEhqemlpb1JaZUd6NUthX25SOEtwUGxPWTZpYlIzNkw5OE43cnN2aEhqbXM5WU9kelpHaWZtdVFqUXZueE9MY0JmSVVsd1JOUlF0VmdVYi01ZkxQREdnWUJMRWRN?oc=5",
+      "published_zurich": "29.12.2026, 13:03 MEZ",
+      "topic": "Ukraine"
     }
   ]
 }
