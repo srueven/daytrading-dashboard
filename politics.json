@@ -1,22 +1,36 @@
 {
-  "generated_at": "2026-12-29T00:35:20+01:00",
-  "generated_at_label": "29.12.2026, 00:35 MEZ",
+  "generated_at": "2026-12-29T12:50:42+01:00",
+  "generated_at_label": "29.12.2026, 12:50 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
     {
-      "title": "Why did Trump strike Cuba now?",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sWDVodDJYUVNsQ0dWVXpzU2g5UF9ZOTl2UmJ1SXNPWHQ2N3MzdFNERjM1dXpEM1plcU1vUkQtamJJQk9zUUszOHQ5Y2M1NFpMdTdnd21vRlVrWW1nSzMtMzZMcTdRVzFLaFV1RjhscVRIcVFfNXFfV0Fub9IBgAFBVV95cUxPajNPa3RnZkQzOU96WU45STlNbDM3MGM3TFBOMnFqSkhkcEY1S29XdEdpYnRmT2wwZUZMeHNGcUl6a29xc0hkT1owTTRURWRTUDVDTkJRZ1FDVWlLOFNnWDhIb2hfWXFVZ0lEWThwcHBPT3FOV2tmOE9GLXJYX2MxZg?oc=5",
-      "published_zurich": "28.12.2026, 23:40 MEZ",
+      "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
+      "published_zurich": "29.12.2026, 11:46 MEZ",
       "topic": "Weißes Haus"
     },
     {
-      "title": "Cuba Strike and China Trade Tensions Rattle Markets - US Market Wrap",
+      "title": "Iran's Foreign Minister: Misunderstandings occurred between Tehran and baghdad but Iran's position is clear - State Media.",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909690/Cuba-Strike-and-China-Trade-Tensions-Rattle-Markets---US-Market-Wrap.aspx?xy=rss",
-      "published_zurich": "28.12.2026, 22:07 MEZ",
+      "url": "https://www.financialjuice.com/News/9910237/Irans-Foreign-Minister-Misunderstandings-occurred-between-Tehran-and-baghdad-but-Irans-position-is-clear---State-Media.aspx?xy=rss",
+      "published_zurich": "29.12.2026, 09:41 MEZ",
+      "topic": "Iran"
+    },
+    {
+      "title": "Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910120/Russia-SP-Global-December-manufacturing-PMI-at-519-Versus-489-in-November.aspx?xy=rss",
+      "published_zurich": "29.12.2026, 07:00 MEZ",
+      "topic": "Ukraine"
+    },
+    {
+      "title": "Trump Follows Xi Jinping With Government Stakes in 41 Companies",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdURzOTgwZ0l5ZTQxQXNYZDlHZjBvcHJhY3ZHT1g3SVFWd3FSY3ZEVThnNmQ1YW10c0FpQ0FlVUc1T3J4Y1kxT21sM2RsVlFMMjkxNTRBMmNIblBJLTFpUjh5LXJvVmphQ2YxUjQ5a2MtTW5KVWN0UzNuOG1jU3NCckxZZDRNR3dUVlFnSzB3?oc=5",
+      "published_zurich": "29.12.2026, 05:56 MEZ",
       "topic": "China"
     },
     {
@@ -25,20 +39,6 @@
       "url": "https://www.financialjuice.com/News/9909647/Brent-crude-futures-settle-at-9015bbl-down-65-cents-072.aspx?xy=rss",
       "published_zurich": "28.12.2026, 20:53 MEZ",
       "topic": "Öl"
-    },
-    {
-      "title": "Government must be honest about threats Russia poses to Britain, experts say",
-      "source": "The Independent",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDFUZ2NNZ1VpSkV2c0FZWlVZMmVtOWZ5STBWWklsNHVoaVlJdURFYUpkb0VxeThfNDZjZzJZaXRZdDUtYnUzWllPYm5FUTQ4dTM0WTUxekh4b2xaaUE0REQwVll3TVlFM0Z2REdrV2FTeXRXcFVJMl84bUFjVmJHdXliUFFSOThmV0JGbHV3RFZQb3ZvUEZjSkg0dE5wRmJDQU9zUEVITGVOemFVM1E?oc=5",
-      "published_zurich": "28.12.2026, 20:01 MEZ",
-      "topic": "Ukraine"
-    },
-    {
-      "title": "'Unprovoked act of aggression': Iran, China and Russia blast US government's strike on Cuba",
-      "source": "LBC",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxQzdDc0tobHZ6Vmh2VnBfZUliRmxQWDJxWFROWkhIcm9FOTRfWHJLVGRzdWttd2FCSk0xcXhaclhPQXV2X0hDUW91aURpVTFycXlZaThOcWtmVkh1RFpzRzhYQUpyUTBEUVpNWTBxTTFSSE0?oc=5",
-      "published_zurich": "28.12.2026, 11:00 MEZ",
-      "topic": "Iran"
     }
   ]
 }
