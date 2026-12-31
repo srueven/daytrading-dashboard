@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-31T12:44:46+01:00",
-  "generated_at_label": "31.12.2026, 12:44 MEZ",
+  "generated_at": "2026-12-31T20:14:13+01:00",
+  "generated_at_label": "31.12.2026, 20:14 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Google News",
   "source_url": "https://news.google.com/rss/search",
   "items": [
+    {
+      "title": "Trump: Cuban drones aren't dangerous if known to us - NBC",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9913213/Trump-Cuban-drones-arent-dangerous-if-known-to-us---NBC.aspx?xy=rss",
+      "published_zurich": "31.12.2026, 19:45 MEZ",
+      "topic": "Weißes Haus"
+    },
+    {
+      "title": "Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx?xy=rss",
+      "published_zurich": "31.12.2026, 18:57 MEZ",
+      "topic": "Iran"
+    },
+    {
+      "title": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+      "source": "Kotaku",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVN2MUhOU2d4MHlLQ2lCZTFVWWFFM0JNaFl1emQ1LTRGckx1UFhIN3Q2M0ppMTFybTBscng1UFhFWFhiMEtud25ZdXdXdGZvOENETExuaGhLeFFnT2VycmFIaFd2YXNwdUZvSFAtR0I5Ny14RkxjWG5oNjBCZ0ZxdVdoSHp6Y3lhOTlRbXJIMA?oc=5",
+      "published_zurich": "31.12.2026, 16:15 MEZ",
+      "topic": "Zölle"
+    },
     {
       "title": "China’s President Xi: China oil prices and CPI remain basically stable",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9912823/Chinas-President-Xi-China-oil-prices-and-CPI-remain-basically-stable.aspx?xy=rss",
       "published_zurich": "31.12.2026, 12:09 MEZ",
       "topic": "Öl"
-    },
-    {
-      "title": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
-      "published_zurich": "31.12.2026, 10:38 MEZ",
-      "topic": "Iran"
-    },
-    {
-      "title": "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912480/White-House-tariff-terms-applicable-percentage-thresholds-to-Haiti-under-section-213a-of-CBERA-effective-through-Dec-31-2028.aspx?xy=rss",
-      "published_zurich": "31.12.2026, 04:43 MEZ",
-      "topic": "Zölle"
-    },
-    {
-      "title": "White House: Trump signs decree modifying copper imports into US",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912447/White-House-Trump-signs-decree-modifying-copper-imports-into-US.aspx?xy=rss",
-      "published_zurich": "31.12.2026, 03:40 MEZ",
-      "topic": "Weißes Haus"
     },
     {
       "title": "China's Xi, Putin swap new year wishes: Xinhua",
