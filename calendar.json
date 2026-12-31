@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-29T00:35:20+01:00",
-  "generated_at_label": "29.12.2026, 00:35 MEZ",
+  "generated_at": "2026-12-31T12:44:46+01:00",
+  "generated_at_label": "31.12.2026, 12:44 MEZ",
   "timezone": "Europe/Zurich",
   "source": "Forex Factory · ff_calendar_thisweek.json",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
-      "date": "2026-12-30",
-      "time": "20:00",
-      "time_zurich": "2026-12-30T20:00:00+01:00",
-      "title": "FOMC Meeting Minutes",
+      "date": "2027-01-01",
+      "time": "14:00",
+      "time_zurich": "2027-01-01T14:00:00+01:00",
+      "title": "Bank Holiday",
       "country": "USD",
-      "impact": "High",
-      "impact_de": "hoch"
+      "impact": "Holiday",
+      "impact_de": "feiertag"
     }
   ]
 }
